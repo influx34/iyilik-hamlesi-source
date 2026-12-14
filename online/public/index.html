@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f2e9"><meta name="description" content="İyilik Hamlesi — çevrim içi çok oyunculu değerler ve strateji oyunu.">
+<script src="/browser-storage.js?v=d119fdc5f2bdbb60"></script>
+<title>İyilik Hamlesi · Çevrim İçi Oyun</title>
+<link rel="stylesheet" href="/game-audio.css?v=be8d157363ea00c8"><script src="/game-audio.js?v=4c0de7b96533a758" defer></script>
+<link rel="icon" href="/favicon.ico?v=20261026a" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20261026a">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=20261026a">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261026a">
+
+<script src="/account-redirect.js?v=b7be5f252f990a81"></script>
+<link rel="stylesheet" href="/entry-gateway.css?v=157cc759be7461fb"><script src="/entry-gateway.js?v=463ea292741d0565" defer></script>
+<link rel="stylesheet" href="/style.css?v=55464f80aaaa46cf"><link rel="stylesheet" href="/lobby-bots.css?v=78d197c443fa65ee"><script src="/table-ui.js?v=9012ab7e4eb10985" defer></script><script src="/app.js?v=205047fa32512f86" defer></script><link rel="stylesheet" href="/account-modal.css?v=1d80cb06fc7b5ed4"><link rel="stylesheet" href="/voice.css?v=61657c7525906cef"><script src="/account-modal.js?v=cea96aa2a71ce3b4" defer></script><script src="/voice.js?v=b2d4200e740e14fb" defer></script>
+<link rel="stylesheet" href="/compact-layout.css?v=36c82377e6e143af">
+<link rel="stylesheet" href="/illustrated-table.css?v=0d54241b8bcabc04">
+<link rel="stylesheet" href="/social.css?v=33151b150d873281"><script defer src="/social.js?v=7c067617daede353"></script>
+<script defer src="/staff-notifications.js?v=e329a941323f625f"></script><script defer src="/community.js?v=1b9152952b39af2f"></script><link rel="stylesheet" href="/admin-crown.css?v=33f54c79d42fea42"><link rel="stylesheet" href="/staff-notifications.css?v=eaf6f2d268cd28db"><script defer src="/game-return.js?v=af97c454a4656077"></script>
+<script src="/card-timing.js?v=8cbb260488f3da47"></script>
+<link rel="stylesheet" href="/game-return.css?v=67a733a029e65b98">
+<meta name="ih-release" content="ih-f88fc42a2173e34c">
+</head><body data-screen="home">
+<a class="skip" href="#app">Oyun alanına geç</a>
+<header class="bar"><div class="bar-inner">
+<a class="brand" href="/" id="brand" aria-label="İyilik Hamlesi ana sayfa"><img class="brand-logo" src="/logo.png" alt="İyilik Hamlesi"></a>
+<div id="game-hud" class="game-hud" aria-label="Masa bilgileri" hidden></div>
+<div class="bar-right"><a id="header-login-link" class="rules-link account-header-link" href="/account.html" hidden>Kayıt Ol / Giriş Yap</a><button id="header-profile-link" class="rules-link account-header-link" type="button" aria-haspopup="dialog" aria-controls="account-dialog" hidden>Hesabım</button><button class="rules-link" data-click="rules" type="button">Kurallar</button><span class="status" id="conn" aria-live="polite">Bağlanıyor</span></div>
+</div></header>
+<main id="app" class="container" aria-live="polite"><section class="card"><h1>Oyun yükleniyor…</h1></section></main>
+<dialog id="entry-dialog" class="entry-dialog" aria-labelledby="entry-dialog-title">
+  <div class="entry-dialog-shell">
+    <header class="entry-dialog-head">
+      <div><p class="account-kicker">İYİLİK HAMLESİ · OYUNCU GİRİŞİ</p><h2 id="entry-dialog-title">Kayıt Ol / Giriş Yap</h2></div>
+    </header>
+    <iframe id="entry-frame" title="İyilik Hamlesi güvenli kayıt ve giriş formu" referrerpolicy="no-referrer"></iframe>
+  </div>
+</dialog>
+<dialog id="rules-dialog" class="rules-dialog" aria-labelledby="rules-title">
+ <div class="rules-shell"><header class="rules-head"><h2 id="rules-title">İyilik Hamlesi — Kurallar</h2>
+ <button class="rules-close ui-close" data-click="close-rules" type="button" aria-label="Kuralları kapat">×</button></header>
+ <div class="rules-content" id="rules-content">Kurallar yükleniyor…</div></div>
+</dialog>
+<dialog id="account-dialog" class="account-dialog" aria-labelledby="account-dialog-title">
+  <div class="account-dialog-shell">
+    <header class="account-dialog-top">
+      <div><p class="account-kicker">OYUNCU PROFİLİ</p><h2 id="account-dialog-title">Hesabım</h2></div>
+      <button id="account-dialog-close" type="button" class="account-dialog-close ui-close" aria-label="Hesabım penceresini kapat">×</button>
+    </header>
+    <div id="account-dialog-notice" class="account-dialog-notice" role="status" aria-live="polite" hidden></div>
+    <div id="account-dialog-content" class="account-dialog-content" aria-live="polite">
+      <p class="account-dialog-loading">Profil bilgileri yükleniyor…</p>
+    </div>
+  </div>
+</dialog>
+<div id="toast" class="toast hidden" role="alert"></div><div id="voice-audio-root" hidden aria-hidden="true"></div>
+<footer class="footer"><nav class="footer-links" aria-label="İletişim ve yasal bilgiler"><a href="mailto:support@example.invalid">İletişim</a><a href="/legal.html?doc=privacy">Gizlilik Politikası</a><a href="/legal.html?doc=kvkk">KVKK</a></nav></footer>
+<script src="/release-watch.js?v=d457cf516d3c2342" defer></script>
+</body></html>

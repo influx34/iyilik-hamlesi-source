@@ -1,0 +1,459 @@
+/* Compact online layout. The table's tracks depend on the viewport and seat
+   count, NEVER on the current card/phase. Long content scrolls inside the card;
+   the clock, bid controls, chance cards and player seats retain their positions. */
+:root{--site-header-height:72px;--table-gap:10px;--luck-height:142px}
+body{min-height:100svh;display:flex;flex-direction:column}
+.container{width:100%;max-width:1600px;padding:16px 24px}
+.bar-inner{max-width:1600px;min-height:72px;padding:8px 24px;gap:14px}
+.brand-logo{height:50px;width:200px}
+.footer{width:100%;max-width:1600px;margin:auto auto 0;padding:4px 24px}
+.footer-links a{min-height:30px}
+#game-hud[hidden]{display:none}
+.game-hud{display:flex;align-items:center;justify-content:space-between;flex:1;gap:8px;min-width:0}
+.hud-stat{display:flex;flex-direction:column;justify-content:center;min-width:54px;padding-left:12px;border-left:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hud-stat>span:first-child{font-size:10px;color:var(--muted);line-height:1.4}
+.hud-stat strong{font-size:15px;line-height:1.4;white-space:nowrap}
+.hud-room strong{letter-spacing:.035em}
+.hud-turn{min-width:75px;max-width:150px}
+.hud-turn strong{overflow:hidden;text-overflow:ellipsis}
+.hud-turn.your-turn strong{color:var(--green)}
+.hud-clock{min-width:80px}
+.hud-clock #countdown{font-size:24px;line-height:1.2;white-space:nowrap}
+.hud-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.hud-actions .btn{white-space:nowrap;padding:8px 10px;min-height:40px}
+body[data-screen=playing] .bar-right{gap:6px;flex-shrink:0}
+body[data-screen=playing] .rules-link{padding:8px}
+body[data-screen=playing] .brand-logo{width:184px;max-width:184px}
+
+/* Home: brand at left, creation and discovery in the SAME right-hand region. */
+.home-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0;align-items:stretch}
+.home-panels .card{padding:20px;border-radius:19px;min-width:0}
+.home-panels h2{font-size:27px;margin-bottom:14px}
+.home-panels .eyebrow{font-size:11px;margin-bottom:4px}
+.home-panels .form-field{margin-bottom:12px}
+.home-panels label{margin-bottom:5px;font-size:12px}
+.home-panels input,.home-panels select{height:42px}
+.home-panels .voice-private-option{font-size:12px;line-height:1.4;margin:12px 0}
+.home-panels .voice-private-option input{height:18px}
+.home-panels .registered-player-name{padding:10px 12px}
+.home-panels .open-rooms-section{margin:0;min-height:0;min-width:0;display:flex}
+.home-panels .room-browser{width:100%;display:flex;flex-direction:column;min-height:0}
+.home-panels .headingrow{margin-bottom:12px;gap:8px}
+.home-panels .room-code-entry{padding:10px 12px;margin-bottom:12px}
+.home-panels .room-code-entry .subtle{font-size:11px;margin-bottom:8px}
+.home-panels .room-code-entry-controls{gap:6px;flex-direction:row}
+.home-panels .room-code-entry-controls button{font-size:11px;padding:8px;min-height:42px;width:auto}
+.home-panels .room-code-entry-controls button .icon{display:none}
+.home-panels .room-code-entry-controls input{letter-spacing:.06em;padding:8px;max-width:none}
+.home-panels .filters{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.home-panels .filters>div:last-child{grid-column:auto}
+.home-panels .filters select{font-size:12px;padding:7px}
+.home-panels .rooms{grid-template-columns:1fr;grid-auto-rows:max-content;gap:8px;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;flex:1}
+.home-panels .roomitem{padding:10px;gap:8px}
+.home-panels .roomitem strong{font-size:16px}
+.home-panels .room-meta{font-size:11px}
+.home-panels .empty{padding:20px 10px}
+
+/* Lobby: eight people take four compact rows, not eight tall ones. */
+.lobby-heading{gap:12px;margin-bottom:10px}
+.lobby-heading h1{font-family:var(--serif);font-size:28px;font-weight:500;line-height:1.2}
+.lobby-heading .eyebrow{font-size:10px;margin-bottom:2px}
+.lobby-heading>.pill{white-space:nowrap;margin-left:auto}
+.lobby-heading .bot-exp-warning{flex:1;margin:0;font-size:11px;padding:6px 10px}
+.lobbygrid{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.lobbygrid>.card{padding:16px;border-radius:18px;min-width:0}
+.lobbygrid h2{font-size:24px;margin-bottom:10px}
+.lobby-players .playerlist{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.lobby-players .playerline{min-height:44px;padding:0 10px;gap:6px;flex-wrap:nowrap}
+.lobby-players .playerline strong{font-size:13px}
+.lobby-players .playerline-actions{gap:2px}
+.lobby-players .playerline .pill{font-size:10px;padding:4px 7px}
+.lobby-actions{display:flex;gap:8px;margin-top:10px}
+.lobby-actions>.btn{flex:1;min-height:42px}
+.lobby-help,.lobby-waiting{font-size:11px;margin:6px 0 0;line-height:1.35}
+.lobby-invite .room-code{font-size:29px;padding:0 0 8px}
+.lobby-invite .divider{margin:12px 0}
+.lobby-invite .subtle{font-size:12px}
+.lobby-invite h3{margin-bottom:5px}
+.lobby-leave{margin-top:10px}
+body[data-screen=waiting] .communications-grid{gap:12px;margin-top:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+body[data-screen=waiting] .chat-panel,body[data-screen=waiting] .voice-panel{padding:14px 16px;border-radius:18px}
+body[data-screen=waiting] .chat-panel h3{font-size:21px;margin-bottom:8px}
+body[data-screen=waiting] .chat-messages{height:clamp(80px,calc(100svh - 708px),190px);padding:9px}
+body[data-screen=waiting] .chat-form{margin-top:8px}
+body[data-screen=waiting] .chat-form>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+body[data-screen=waiting] .chat-compose input{height:40px}
+body[data-screen=waiting] .chat-hint{font-size:11px;margin-top:5px}
+body[data-screen=waiting] .voice-panel h3{font-size:21px}
+body[data-screen=waiting] .voice-members{max-height:115px;overflow:auto;overscroll-behavior:contain;margin-top:8px}
+body[data-screen=waiting] .voice-member{padding:5px 0}
+
+/* Fixed table and compact common targets. No content-dependent grid rows. */
+body[data-screen=playing] .container{padding:10px 24px 8px}
+body[data-screen=playing] .footer{margin:0 auto;padding:0 24px;font-size:10px}
+body[data-screen=playing] .footer-links a{min-height:26px}
+.game-top{gap:12px;margin:0 0 8px;min-height:32px}
+.game-top h1{font-size:23px;white-space:nowrap;line-height:1.3}
+.game-top .bot-exp-warning{flex:1;margin:0;padding:5px 9px;font-size:11px;line-height:1.35}
+.fixed-table{gap:var(--table-gap);grid-template-columns:minmax(0,1fr) 290px;align-items:stretch}
+.fixed-table>.goals-section{grid-column:1;grid-row:1;min-height:0;margin:0;padding:8px;display:grid;grid-template-columns:102px minmax(0,1fr);gap:8px;border-radius:15px}
+.fixed-table .goals-section>.headingrow{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;margin:0;padding-left:4px}
+.fixed-table .goals-section h2{font-size:12px;line-height:1.35}
+.fixed-table .goals-section .pill{padding:0;border:0;font-size:10px}
+.fixed-table .goals{gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.fixed-table .goal{padding:6px 9px;gap:4px;border-radius:10px}
+.fixed-table .goal-top{gap:6px}
+.fixed-table .goal h3,.fixed-table .prize{font-size:12px;line-height:1.3}
+.fixed-table .goal p{font-size:11px;line-height:1.25;min-height:0}
+.fixed-table .goal .subtle{font-size:10px;line-height:1.2}
+.fixed-table .progress{height:3px;flex-shrink:0}
+.fixed-table>.gamearea{grid-column:1;grid-row:2;min-height:0;min-width:0}
+.fixed-table .story-card,.fixed-table .stage-empty{height:100%;min-height:0;border-radius:17px}
+.fixed-table .story-card{display:flex;flex-direction:column}
+.fixed-table .stage-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+.fixed-table .card-masthead{flex-shrink:0;padding:10px 16px;gap:12px;min-height:64px}
+.fixed-table .card-emblem{width:40px;height:40px;border-radius:11px}
+.fixed-table .card-emblem .icon{width:25px;height:25px}
+.fixed-table .card-masthead h2{font-size:26px;line-height:1.15;margin:2px 0 0}
+.fixed-table .card-category{font-size:9px;line-height:1.2;display:block}
+.fixed-table .card-inner{flex:1;min-height:0;padding:12px 16px;display:flex;flex-direction:column;gap:10px}
+.story-scroll,.auction-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;outline-offset:-3px}
+.fixed-table .scenario-text{font-size:15px;line-height:1.45;margin-bottom:10px}
+.fixed-table .options{gap:6px}
+.fixed-table .option{padding:8px 10px;gap:10px;align-items:center;border-radius:10px}
+.fixed-table .option-copy{font-size:14px;line-height:1.4}
+.fixed-table .option .detail{flex-shrink:0;margin:0;font-size:12px;padding:5px 8px}
+.fixed-table .option.selected{background:#f4eef9;border-color:#a991c4}
+.fixed-table .option.selected .letter{background:var(--time);color:white;border-color:var(--time)}
+.fixed-table .pass-choice{margin-top:8px;padding:8px 11px;display:flex;align-items:center;gap:12px;border-radius:11px}
+.fixed-table .pass-choice>div{min-width:0;flex:1}
+.fixed-table .pass-choice h3{font-size:13px;line-height:1.35;margin-bottom:2px}
+.fixed-table .pass-choice p{font-size:12px;line-height:1.4;margin-top:2px}
+.fixed-table .pass-choice .btn{flex-shrink:0;min-width:114px;min-height:38px;font-size:12px;padding:8px 12px}
+.luck-slot{height:var(--luck-height);flex-shrink:0;border:1px solid #e4e5d9;border-radius:12px;background:#f8f8f0;display:flex;align-items:center;gap:20px;padding:10px 16px}
+.luck-copy{flex:0 1 265px;min-width:0}
+.luck-copy .eyebrow{font-size:9px;margin:0 0 4px}
+.luck-copy h3{font-family:var(--serif);font-size:22px;font-weight:500;line-height:1.2;margin:0 0 5px}
+.luck-copy .subtle,.luck-result p{font-size:12px;line-height:1.35}
+.luck-copy .btn{margin-top:7px;min-height:38px;padding:8px 12px;font-size:12px}
+.luck-copy .btn .icon{width:16px;height:16px}
+.luck-slot .luck-result.result{margin:0;padding:6px 8px;border-radius:9px;width:100%}
+.luck-slot .luck-result h3{color:inherit;font-size:20px}
+.luck-slot .chance{margin:0;gap:13px;flex-shrink:0}
+.luck-slot .chance button,.luck-slot .chance-card{display:grid;place-items:center;position:relative;width:78px;height:115px;border:3px solid #f7e8c9;border-radius:10px;background:var(--green);color:#eed8a5;box-shadow:0 4px 10px #244b3a1c;transform:none}
+.luck-slot .chance button:before{inset:7px}
+.luck-slot .chance .icon{width:35px;height:35px;stroke-width:1.2}
+.luck-slot .chance button:hover:not(:disabled){transform:translateY(-3px)}
+.luck-slot .chance-card.revealed{background:#f8f1ff;border-color:#a991c4;color:var(--time)}
+.chance-letter{font-family:var(--serif);font-size:58px;line-height:1}
+.auction-actions{flex-shrink:0;min-height:96px}
+.auction-actions .controls{margin:0;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px}
+.auction-actions .controls>.btn{min-width:160px;width:auto;height:44px}
+.auction-actions input{height:44px}
+.auction-actions label{font-size:12px;margin-bottom:5px}
+.fixed-table .eventcost{margin:8px 0;font-size:13px}
+.fixed-table .auctionlist{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:8px 0}
+.fixed-table .bidrow{padding:8px 10px;min-height:40px;font-size:13px;gap:8px}
+.bidrow>span{min-width:0;overflow-wrap:anywhere}
+
+/* Three opponents at right; the remaining four have fixed seats below. */
+.table-sidebar{grid-column:2;grid-row:1 / span 2;display:flex;flex-direction:column;gap:10px;min-height:0;min-width:0}
+.table-sidebar .mine{padding:13px;border-radius:16px;flex-shrink:0}
+.table-sidebar .mine .headingrow{margin-bottom:10px;gap:8px}
+.table-sidebar .mine h3{font-family:var(--serif);font-size:24px;font-weight:500;overflow-wrap:anywhere}
+.table-sidebar .eyebrow{font-size:9px;margin-bottom:3px}
+.table-sidebar .res{padding:7px 9px;gap:5px}
+.table-sidebar .res b{font-size:18px}
+.table-sidebar .distances{margin-top:8px;gap:4px;justify-content:space-between}
+.fixed-table .distances span{padding:3px 5px;font-size:10px;white-space:nowrap}
+.other-players{min-height:0;overflow:auto;overscroll-behavior:contain}
+.other-players>h3{font-family:var(--serif);font-size:20px;font-weight:500;margin:0 0 6px}
+.other-list{gap:7px}
+.fixed-table .other{padding:9px 11px;border-radius:12px;min-width:0}
+.fixed-table .other .headingrow{margin:0 0 5px;gap:6px}
+.fixed-table .other .headingrow>strong{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}
+.other-score{font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bot-tag{font-size:9px;font-weight:500;color:var(--muted)}
+.fixed-table .other .res{padding:0;gap:1px}
+.fixed-table .other .res small{font-size:9px}
+.fixed-table .other .res b{font-size:16px}
+.fixed-table .other .distances{margin-top:6px}
+.extra-players{grid-column:1 / -1;grid-row:3;border:1px solid var(--line);border-radius:15px;background:var(--white);padding:8px;display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;min-height:0}
+.extra-heading{padding-left:5px;display:flex;flex-direction:column;justify-content:center}
+.extra-heading h3{font-family:var(--serif);font-size:19px;font-weight:500;line-height:1.15;margin:0 0 4px}
+.extra-heading span{font-size:10px;color:var(--muted)}
+.extra-list{display:grid;grid-template-columns:repeat(var(--players),minmax(0,1fr));gap:8px;min-width:0}
+.extra-list .other{padding:6px 9px}
+.extra-list .res{flex-direction:row;justify-content:center;gap:4px}
+.extra-list .res small{font-size:0!important}
+.extra-list .res small .icon{display:block;width:12px;height:12px;margin:0}
+.extra-list .res b{font-size:14px!important}
+.extra-list .distances{justify-content:space-between;gap:2px;flex-wrap:nowrap}
+.extra-list .distances span{font-size:9px;padding:2px 4px}
+
+/* In-game communication opens over the table, never pushes its tracks down.
+   The native details disclosure stays open through state updates. */
+.game-comms{flex-shrink:0;margin-left:auto}
+.game-comms>summary{font-size:12px;font-weight:650;cursor:pointer;min-height:32px;padding:6px 9px;border:1px solid var(--line);border-radius:9px;background:var(--white);color:var(--green)}
+.chat-unread{display:inline-flex;align-items:center;gap:5px;margin-left:7px;padding:2px 7px;border-radius:999px;background:#b42318;color:#fff;font-size:11px;font-weight:750;vertical-align:middle}
+.chat-unread-dot{width:5px;height:5px;flex:none;border-radius:50%;background:currentColor}
+.comms-popover{position:fixed;right:24px;top:calc(var(--site-header-height) + 48px);z-index:19;width:min(830px,calc(100vw - 32px));max-height:calc(100dvh - var(--site-header-height) - 64px);overflow:auto;background:var(--paper);border:1px solid #b9cbbc;border-radius:18px;box-shadow:0 12px 60px #163e2e45;padding:14px}
+.comms-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.comms-heading h2{font-family:var(--serif);font-weight:500;font-size:24px;margin:0}
+.comms-popover .communications-grid{margin-top:10px;gap:10px}
+.comms-popover .card{padding:14px;border-radius:12px}
+.comms-popover .voice-members{max-height:220px;overflow:auto;overscroll-behavior:contain}
+
+@media(min-width:1180px){
+ body[data-screen=home] .landing-hero{grid-template-columns:minmax(240px,.85fr) minmax(0,1.8fr);gap:22px;padding:0;height:calc(100svh - var(--site-header-height) - 78px);min-height:510px;max-height:790px;align-items:center;grid-template-rows:minmax(0,1fr)}
+ .home-panels{height:min(100%,650px);min-height:0}
+ .hero-copy{padding:0;min-width:0}
+ .hero-logo{height:90px;width:300px;margin-bottom:10px}
+ .landing-hero .hero-copy h1{font-size:clamp(38px,3.7vw,57px)}
+ .hero-copy>p{font-size:15px;line-height:1.5}
+ .hero-deck{transform:scale(.78);transform-origin:top left;height:190px;margin:28px 0 0}
+ /* Extremely short windows may page-scroll rather than collapse the reading area. */
+ .fixed-table{height:calc(100svh - var(--site-header-height) - 88px);min-height:540px;grid-template-rows:82px minmax(0,1fr)}
+ .fixed-table.has-extra{grid-template-rows:82px minmax(0,1fr) 100px}
+}
+@media(min-width:1180px) and (max-height:800px){
+ :root{--luck-height:112px;--table-gap:8px}
+ .fixed-table{grid-template-rows:76px minmax(0,1fr)}
+ .fixed-table.has-extra{grid-template-rows:76px minmax(0,1fr) 100px}
+ .fixed-table .card-masthead{padding:7px 13px;min-height:53px}
+ .fixed-table .card-emblem{width:34px;height:34px}
+ .fixed-table .card-masthead h2{font-size:23px}
+ .fixed-table .card-inner{padding:8px 12px;gap:8px}
+ .fixed-table .scenario-text{font-size:14px;line-height:1.35;margin-bottom:7px}
+ .fixed-table .option{padding:5px 8px;gap:8px}
+ .fixed-table .option-copy{font-size:13px;line-height:1.35}
+ .fixed-table .pass-choice{padding:6px 9px;margin-top:6px}
+ .luck-slot{padding:7px 12px;gap:16px}
+ .luck-slot .chance button,.luck-slot .chance-card{height:92px;width:64px}
+ .luck-copy h3{font-size:20px}
+ .luck-copy .btn{margin-top:5px}
+ .table-sidebar{gap:8px}
+ .table-sidebar .mine{padding:10px}
+ .table-sidebar .mine h3{font-size:21px}
+ .table-sidebar .mine .headingrow{margin-bottom:7px}
+ .table-sidebar .mine .res{padding:5px 8px}
+ .table-sidebar .other{padding:7px 9px}
+ .table-sidebar .other .headingrow{margin-bottom:3px}
+ .table-sidebar .other .distances{margin-top:4px}
+ .fixed-table .distances span{padding:2px 4px}
+ .hero-logo{height:70px}
+ .hero-deck{transform:scale(.66);height:155px;margin-top:22px}
+}
+@media(max-width:1179px){
+ body[data-screen=playing] .bar-inner{flex-wrap:wrap;gap:6px 12px}
+ body[data-screen=playing] .bar-right{margin-left:auto}
+ .game-hud{order:3;flex-basis:100%;gap:6px;padding:5px 0}
+ .hud-stat{padding-left:9px}
+ .hud-stat:first-child{padding-left:0;border:0}
+ .landing-hero{grid-template-columns:1fr;gap:18px;padding:0}
+ .hero-copy{display:none}
+ .home-panels{height:600px;min-height:0}
+ .fixed-table{grid-template-columns:minmax(0,1fr) 250px;grid-template-rows:90px 600px}
+ .fixed-table.has-extra{grid-template-rows:90px 600px auto}
+ .fixed-table>.goals-section{grid-template-columns:1fr}
+ .fixed-table .goals-section>.headingrow{flex-direction:row;align-items:center;justify-content:space-between;padding:0;gap:6px}
+ .fixed-table .goals-section h2{font-size:12px}
+ .fixed-table .goal{padding:5px 8px;gap:3px}
+ .fixed-table .goal-top{flex-wrap:wrap;gap:2px 6px}
+ .game-top{flex-wrap:wrap}
+ .game-top .bot-exp-warning{min-width:200px}
+ .extra-players{grid-template-columns:1fr}
+ .extra-heading{flex-direction:row;gap:12px;align-items:center;justify-content:space-between}
+ .extra-heading h3{font-size:18px;margin:0}
+ .luck-slot{gap:12px;padding:10px}
+ .luck-copy{flex-basis:210px}
+ .luck-slot .chance{gap:8px}
+ .luck-slot .chance button,.luck-slot .chance-card{width:65px;height:105px}
+}
+@media(max-width:899px){
+ .container,body[data-screen=playing] .container{padding:12px 16px}
+ .bar-inner{padding:8px 16px}
+ .lobbygrid{grid-template-columns:1fr;gap:10px}
+ body[data-screen=waiting] .communications-grid{grid-template-columns:1fr}
+ .lobby-heading{flex-wrap:wrap}
+ .lobby-heading .bot-exp-warning{order:3;flex-basis:100%}
+ .lobby-invite{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;align-items:center}
+ .lobby-invite h2{margin:0;font-size:20px}
+ .lobby-invite .room-code{padding:0;justify-self:end}
+ .lobby-invite .divider{display:none}
+ .lobby-invite>h3{display:none}
+ .lobby-invite>.btn{grid-column:1 / -1}
+ .lobby-invite .subtle{margin:0}
+ .lobby-leave{margin:0;justify-self:end}
+ .fixed-table,.fixed-table.has-extra{grid-template-columns:1fr;grid-template-rows:auto 650px auto auto}
+ .fixed-table>.goals-section{grid-column:1;grid-row:1}
+ .fixed-table>.gamearea{grid-row:2}
+ .table-sidebar{grid-column:1;grid-row:3;display:grid;grid-template-columns:1fr 1fr;align-items:start}
+ .extra-players{grid-row:4;grid-column:1}
+ .extra-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fixed-table .other-list{grid-template-columns:1fr}
+ .game-top .bot-exp-warning{order:3;flex-basis:100%}
+ .comms-popover{right:16px;top:calc(var(--site-header-height) + 12px)}
+ .comms-popover .communications-grid{grid-template-columns:1fr}
+}
+@media(max-width:599px){
+ .bar-inner{padding:6px 12px}
+ body[data-screen=playing] .brand-logo{width:150px;max-width:150px;height:42px}
+ .game-hud{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 4px;padding:4px 0}
+ .hud-stat{padding-left:6px;min-width:0}
+ .hud-stat strong{font-size:13px}
+ .hud-turn{grid-column:1 / 3;grid-row:2;max-width:none;border:0;padding-left:0}
+ .hud-turn>span{display:none}
+ .hud-clock{grid-column:4;grid-row:1;min-width:0}
+ .hud-clock #countdown{font-size:22px}
+ .hud-actions{grid-column:3 / 5;grid-row:2;justify-content:flex-end;gap:4px}
+ .hud-actions .btn{font-size:10px;padding:6px 8px;min-height:34px}
+ .home-panels{grid-template-columns:1fr;min-height:0;height:auto}
+ .home-panels .rooms{max-height:300px}
+ .home-panels .card{padding:17px}
+ .lobby-players .playerlist{grid-template-columns:1fr}
+ .lobby-heading h1{font-size:25px}
+ .lobby-invite{grid-template-columns:1fr}
+ .lobby-invite .room-code{justify-self:start}
+ .lobby-invite>.btn{grid-column:auto}
+ .lobby-leave{justify-self:start}
+ .fixed-table .goals{grid-template-columns:1fr;gap:5px}
+ .fixed-table .goal{display:grid;grid-template-columns:1fr 1fr;gap:4px 9px;padding:7px 9px}
+ .fixed-table .goal-top{grid-column:1 / -1;flex-wrap:nowrap}
+ .fixed-table .goal p{grid-column:1 / -1}
+ .fixed-table .goal .subtle{text-align:right}
+ .fixed-table .progress{align-self:center}
+ .fixed-table .card-masthead{padding:10px;gap:8px}
+ .fixed-table .card-masthead h2{font-size:23px}
+ .fixed-table .card-inner{padding:10px;gap:8px}
+ .fixed-table .scenario-text{font-size:14px}
+ .fixed-table .option{flex-wrap:wrap;gap:6px;padding:8px}
+ .fixed-table .option-copy{font-size:13px;flex-basis:calc(100% - 40px)}
+ .fixed-table .option .detail{margin-left:35px;font-size:11px}
+ .fixed-table .pass-choice{flex-wrap:wrap;gap:7px}
+ .fixed-table .pass-choice>div{flex-basis:100%}
+ .luck-slot{height:190px;flex-wrap:wrap;justify-content:center;gap:8px;padding:9px}
+ .luck-copy{flex:1 1 100%;display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:4px 8px}
+ .luck-copy .eyebrow{display:none}
+ .luck-copy h3{font-size:18px;margin:0}
+ .luck-copy .subtle{font-size:11px}
+ .luck-copy .btn{margin:0;font-size:11px;min-height:34px;padding:6px 9px}
+ .luck-slot .chance button,.luck-slot .chance-card{width:64px;height:93px}
+ .luck-slot .chance{gap:16px}
+ .table-sidebar{grid-template-columns:1fr}
+ .fixed-table .auctionlist{grid-template-columns:1fr}
+ .auction-actions .controls{grid-template-columns:1fr;gap:8px}
+ .auction-actions .controls>.btn{width:100%;min-width:0}
+ .offerfields{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .extra-list{grid-template-columns:1fr}
+ .game-top h1{font-size:21px}
+ .game-comms>summary{font-size:11px}
+ .game-top{gap:8px}
+ .comms-popover{right:8px;width:calc(100vw - 16px);padding:10px}
+}
+@media(prefers-reduced-motion:reduce){.luck-slot .chance button{animation:none;transition:none}}
+
+/* Fit a full eight-seat lobby without making names or action targets tiny. */
+@media(min-width:900px){
+ .lobby-heading>div{display:flex;align-items:baseline;gap:12px}
+ .lobby-heading .eyebrow{margin:0}
+ .lobbygrid>.card{padding:12px}
+ .lobbygrid h2{font-size:22px;line-height:1.15;margin-bottom:8px}
+ .lobby-players .playerlist{gap:4px}
+ .lobby-actions{margin-top:8px}
+ .lobby-help,.lobby-waiting{margin-top:4px}
+ .lobby-invite .room-code{font-size:26px;line-height:1.2}
+ .lobby-invite .divider{margin:8px 0}
+ .lobby-invite h3{font-size:14px}
+ body[data-screen=waiting] .chat-panel,body[data-screen=waiting] .voice-panel{padding:12px 14px}
+ body[data-screen=waiting] .footer{padding:2px 24px;font-size:11px}
+ body[data-screen=waiting] .footer-links a{min-height:26px}
+}
+@media(max-width:599px){
+ .bar-inner{flex-wrap:wrap;gap:4px 8px}
+ .bar-right{margin-left:auto;gap:4px;min-width:0;max-width:100%;flex-wrap:wrap;justify-content:flex-end}
+ .bar-right .rules-link{font-size:11px;padding:8px;min-height:40px}
+ .bar-right .status{font-size:10px;padding:5px 7px}
+}
+@media(min-width:900px){body[data-screen=waiting] .container{padding-top:12px;padding-bottom:12px}}
+/* Seven voice participants or a service error must not move the chat composer. */
+@media(min-width:900px){
+ body[data-screen=waiting] .voice-panel{max-height:calc(clamp(80px,calc(100svh - 708px),190px) + 129px);overflow:auto;overscroll-behavior:contain}
+}
+
+
+/* The PAS action now shares the luck strip with the three cards. No duplicate
+   PAS row in the scenario reading area and no changes to server-side rules. */
+@media (min-width:600px){
+ .luck-slot{height:172px;gap:16px}
+ .luck-copy{flex:0 1 clamp(178px,24%,265px)}
+ .luck-slot .chance{gap:10px;flex-shrink:0}
+ .chance-pass{flex:1 1 0;min-width:0;max-width:350px;margin-left:auto;align-self:stretch;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:8px 0 8px 16px;border-left:1px solid #e0e3d8}
+ .chance-pass-button{width:100%;min-height:39px;flex-shrink:0;padding:7px 10px}
+ .chance-pass-text{font-size:12px;line-height:1.37;margin:0;overflow-wrap:anywhere;color:var(--ink)}
+ .chance-pass-cost{font-size:11px;line-height:1.25;margin:0;color:var(--muted)}
+ .chance-pass-reward{font-size:12px;line-height:1.2;color:var(--green)}
+}
+@media (min-width:600px) and (max-width:1179px){
+ .luck-copy{flex-basis:185px}
+ .luck-slot{height:185px;gap:10px}
+ .luck-slot .chance{gap:6px}
+ .luck-slot .chance button,.luck-slot .chance-card{width:60px;height:96px}
+ .chance-pass{padding:5px 0 5px 11px;gap:5px}
+}
+@media (min-width:1180px) and (max-height:800px){
+ .luck-slot{height:145px;gap:10px}
+ .luck-copy{flex-basis:215px}
+ .luck-slot .chance{gap:7px}
+ .luck-slot .chance button,.luck-slot .chance-card{width:60px;height:89px}
+ .chance-pass{gap:4px;padding:4px 0 4px 11px}
+ .chance-pass-button{min-height:31px;padding:4px 8px;font-size:12px}
+ .chance-pass-text{font-size:11px;line-height:1.28}
+ .chance-pass-cost,.chance-pass-reward{font-size:10px}
+}
+@media (max-width:599px){
+ .luck-slot{height:315px;display:grid;grid-template-columns:1fr;grid-template-rows:64px 93px minmax(0,1fr);gap:6px;align-content:stretch;justify-items:stretch;padding:8px}
+ .luck-copy{display:flex;flex-wrap:wrap;justify-content:space-between;align-content:center;gap:3px 6px;min-width:0}
+ .luck-copy h3{font-size:17px}
+ .luck-copy .subtle{font-size:10px}
+ .luck-copy .btn{min-height:31px;padding:5px 7px;font-size:10px}
+ .luck-slot .chance{justify-content:flex-start;gap:8px}
+ .luck-slot .chance button,.luck-slot .chance-card{width:57px;height:90px}
+ .chance-pass{min-width:0;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto auto;gap:2px 8px;align-items:center;padding:7px 0 0;border-top:1px solid #e0e3d8}
+ .chance-pass-button{grid-column:2;grid-row:1 / span 2;min-height:40px;padding:7px 8px;font-size:11px}
+ .chance-pass-text{grid-column:1;grid-row:1;min-width:0;font-size:10px;line-height:1.3;margin:0}
+ .chance-pass-cost{grid-column:1;grid-row:2;font-size:10px;line-height:1.2;margin:0;color:var(--muted)}
+ .chance-pass-reward{grid-column:1 / -1;grid-row:3;font-size:11px;color:var(--green)}
+}
+/* Do not reserve a label column when the fourth through seventh opponents exist. */
+.extra-players{display:block;min-width:0}
+.extra-list{min-width:0;width:100%}
+@media(min-width:900px){
+ .extra-players{padding:8px}
+ .extra-list{grid-template-columns:repeat(var(--players),minmax(0,1fr))}
+}
+/* Three opponents fit fully next to the stage; prevent nested sidebar scrollbars. */
+@media(min-width:900px){
+ .table-sidebar .other-players{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:visible}
+ .table-sidebar .other-players>h3{flex-shrink:0;margin-bottom:5px}
+ .table-sidebar .other-list{display:grid;grid-template-columns:1fr;grid-template-rows:repeat(var(--other-count),minmax(0,1fr));gap:5px;min-height:0;flex:1 1 auto}
+ .table-sidebar .other{display:flex;flex-direction:column;justify-content:center;gap:0;padding:6px 8px;min-height:0;overflow:hidden}
+ .table-sidebar .other .headingrow{margin-bottom:3px}
+ .table-sidebar .other .res{padding:0;gap:0}
+ .table-sidebar .other .res b{font-size:15px;line-height:1.1}
+ .table-sidebar .other .distances{margin-top:4px}
+ .table-sidebar .other .distances span{font-size:9px;padding:2px 4px}
+}
+@media(max-width:899px){
+ .table-sidebar .other-players{overflow:visible}
+ .table-sidebar .other-list{display:grid;grid-template-columns:1fr;grid-template-rows:auto;gap:7px}
+}
+
+@media (min-width:600px) and (max-width:699px){
+ .luck-slot{height:248px;display:grid;grid-template-columns:185px minmax(0,1fr);grid-template-rows:105px minmax(0,1fr);gap:7px}
+ .luck-copy{grid-column:1;grid-row:1}
+ .luck-slot .chance{grid-column:2;grid-row:1;justify-content:flex-start}
+ .chance-pass{grid-column:1 / -1;grid-row:2;max-width:none;width:100%;margin-left:0;padding:6px 0 0;border-left:0;border-top:1px solid #e0e3d8;display:grid;grid-template-columns:minmax(0,1fr) 140px;gap:3px 8px}
+ .chance-pass-button{grid-column:2;grid-row:1 / span 3}
+ .chance-pass-text,.chance-pass-cost,.chance-pass-reward{grid-column:1}
+}

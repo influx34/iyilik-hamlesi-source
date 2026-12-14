@@ -1,0 +1,5 @@
+.staff-notification-badge{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;margin-left:7px;border-radius:999px;background:#c82d36;color:#fff;font:750 11px/1 system-ui,sans-serif;box-shadow:0 0 0 2px #fff;flex:none;vertical-align:middle;text-decoration:none}
+.staff-notification-badge[hidden]{display:none!important}
+#admin-entry-link{display:inline-flex;align-items:center}
+nav [data-tab=reports],nav [data-tab=announcements]{display:flex;align-items:center;justify-content:space-between;gap:8px}
+nav button[aria-current] .staff-notification-badge{box-shadow:0 0 0 2px #195b48}

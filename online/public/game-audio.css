@@ -1,0 +1,17 @@
+.sound-dialog{width:min(440px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overflow:auto;border:1px solid var(--line);border-radius:18px;padding:24px;background:var(--paper);color:var(--ink);box-sizing:border-box}
+.sound-dialog::backdrop{background:#173b3266;backdrop-filter:blur(4px)}
+.sound-dialog header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sound-dialog h2{font-family:var(--serif);font-weight:500;margin:0;font-size:28px}
+.sound-dialog label{display:block;margin-top:16px;font-size:14px}
+.sound-dialog .sound-toggle{display:flex;align-items:center;gap:10px;font-weight:700}
+.sound-dialog input[type=checkbox]{width:18px;height:18px;accent-color:var(--green)}
+.sound-volume-label{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:16px}
+.sound-dialog .sound-volume-label label{margin:0}
+.sound-volume-label output{font-size:13px;font-weight:700;color:var(--green);font-variant-numeric:tabular-nums}
+.sound-dialog input[type=range]{appearance:none;-webkit-appearance:none;display:block;box-sizing:border-box;width:100%;height:24px;padding:0;border:0;background:transparent;margin:10px 0;cursor:pointer;--volume-fill:0%}
+.sound-dialog input[type=range]::-webkit-slider-runnable-track{height:8px;border:0;border-radius:999px;background:linear-gradient(to right,var(--green) 0 var(--volume-fill),#dce4df var(--volume-fill) 100%)}
+.sound-dialog input[type=range]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:18px;height:18px;margin-top:-5px;border:2px solid var(--paper);border-radius:50%;background:var(--green);box-shadow:0 0 0 1px var(--green)}
+.sound-dialog input[type=range]::-moz-range-track{height:8px;border:0;border-radius:999px;background:#dce4df}
+.sound-dialog input[type=range]::-moz-range-progress{height:8px;border-radius:999px;background:var(--green)}
+.sound-dialog input[type=range]::-moz-range-thumb{box-sizing:border-box;width:18px;height:18px;border:2px solid var(--paper);border-radius:50%;background:var(--green);box-shadow:0 0 0 1px var(--green)}
+.sound-settings-button{white-space:nowrap}

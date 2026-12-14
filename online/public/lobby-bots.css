@@ -1,0 +1,44 @@
+/* Waiting-room bot controls: minimal, borderless removal icon. */
+.playerline > strong { min-width: 0; overflow-wrap: anywhere; }
+.playerline-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.playerline-actions .bot-remove,
+.playerline-actions .btn.ghost.bot-remove {
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  color: #285e51;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.playerline-actions .bot-remove svg {
+  width: 19px;
+  height: 19px;
+  stroke-width: 2.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.playerline-actions .bot-remove:not(:disabled):hover {
+  border: 0;
+  background: rgba(40, 94, 81, 0.09);
+  box-shadow: none;
+}
+.playerline-actions .bot-remove:not(:disabled):active {
+  background: rgba(40, 94, 81, 0.16);
+}
+.playerline-actions .bot-remove:disabled {
+  background: transparent;
+  box-shadow: none;
+}
+.bot-remove:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.lobby-bot-controls { margin-top: 18px; }
+.lobby-bot-controls p { margin-top: 10px; }
+@media (max-width: 420px) {
+  .playerline { gap: 8px; flex-wrap: wrap; }
+  .playerline-actions { margin-left: auto; }
+}

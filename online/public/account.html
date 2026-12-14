@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="referrer" content="no-referrer">
+  <script src="/browser-storage.js?v=d119fdc5f2bdbb60"></script>
+<title>İyilik Hamlesi · Oyuncu Hesabı</title>
+<link rel="icon" href="/favicon.ico?v=20261026a" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20261026a">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=20261026a">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261026a">
+
+  <link rel="stylesheet" href="/style.css?v=55464f80aaaa46cf">
+  <link rel="stylesheet" href="/game-audio.css?v=be8d157363ea00c8"><script defer src="/game-audio.js?v=4c0de7b96533a758"></script>
+  <link rel="stylesheet" href="/account.css?v=67c76a517b12e277">
+  <link rel="stylesheet" href="/entry-gateway.css?v=157cc759be7461fb">
+  <script src="/account-bridge.js?v=ce507514e78be5a0"></script>
+  <script defer src="/security-turnstile.js?v=6c646e389b81af57"></script>
+  <script defer src="/account.js?v=2c497d728e4d92e4"></script>
+<link rel="stylesheet" href="/admin-crown.css?v=33f54c79d42fea42"><script src="/card-timing.js?v=8cbb260488f3da47"></script>
+<meta name="ih-release" content="ih-f88fc42a2173e34c">
+</head>
+<body>
+  <header class="bar"><div class="bar-inner">
+    <span class="brand"><img class="brand-logo" src="/logo.png" alt="İyilik Hamlesi"></span>
+    <a class="back-link" id="account-back-to-game" href="/" hidden>Oyuna dön ↗</a>
+  </div></header>
+  <main class="account-shell">
+    <section class="account-card">
+      <p class="eyebrow">İYİLİK HAMLESİ · OYUNCU HESABI</p>
+      <h1 id="account-page-title">Kullanıcı Girişi</h1>
+      <p class="subtle">Hesap oluşturarak avatarını, oyun geçmişini, EXP ve Level ilerlemeni takip edebilirsin. Hesap oluşturmadan misafir olarak oynamak da mümkün.</p>
+
+      <div id="account-message" class="account-message" role="status" aria-live="polite" hidden></div>
+
+      <section id="verification-section" class="account-section" hidden>
+        <h2>E-posta doğrulaması</h2>
+        <p>E-postana gelen bağlantıyı açtın. Hesabını etkinleştirmek için aşağıdaki düğmeye bas.</p>
+        <button id="verify-button" class="primary-button" type="button">E-postamı doğrula</button>
+      </section>
+
+      <section id="reset-confirm-section" class="account-section" hidden>
+        <h2>Yeni şifre belirle</h2>
+        <form id="reset-confirm-form">
+          <label for="reset-new-password">Yeni şifre (en az 8 karakter)</label>
+          <input id="reset-new-password" type="password" name="password" required minlength="8" autocomplete="new-password" maxlength="256">
+          <button class="primary-button" type="submit">Şifremi sıfırla</button>
+        </form>
+      </section>
+
+      <section id="account-profile" class="account-section" hidden>
+        <h2>Hesabım</h2>
+        <div id="profile-details"></div>
+        <p class="subtle">Profil ve oyun geçmişi arayüzü ilerleyen aşamada genişletilecek.</p>
+        <button id="logout-button" type="button" class="secondary-button">Çıkış yap</button>
+      </section>
+
+      <div id="account-forms">
+        <div id="account-tabs" class="account-tabs" role="group" aria-label="Hesap seçenekleri">
+          <button id="show-register" class="account-tab" type="button" aria-pressed="true">Kayıt ol</button>
+          <button id="show-login" class="account-tab" type="button" aria-pressed="false">Giriş yap</button>
+        </div>
+
+        <section id="register-section" class="account-section">
+          <h2>Yeni hesap oluştur</h2>
+          <form id="register-form">
+            <label for="register-username">Kullanıcı adı</label>
+            <input id="register-username" name="username" type="text" required minlength="3" maxlength="16" autocomplete="username" spellcheck="false" placeholder="Örn. İyilik_123">
+            <label for="register-email">E-posta adresi</label>
+            <input id="register-email" name="email" type="email" required autocomplete="email" placeholder="player@example.com">
+            <label for="register-password">Şifre</label>
+            <input id="register-password" name="password" type="password" required minlength="8" maxlength="256" autocomplete="new-password" placeholder="En az 8 karakter">
+            <fieldset class="account-register-avatar-picker">
+              <legend>Avatarını seç</legend>
+              <div class="account-register-avatar-grid" role="radiogroup" aria-label="Avatar seçimi">
+                <label class="account-register-avatar" aria-label="Avatar 1">
+                  <input type="radio" name="avatarId" value="1" aria-label="Avatar 1" required>
+                  <img class="avatar-art" data-avatar="1" src="/avatars/1.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+                </label>
+                <label class="account-register-avatar" aria-label="Avatar 2">
+                  <input type="radio" name="avatarId" value="2" aria-label="Avatar 2" required>
+                  <img class="avatar-art" data-avatar="2" src="/avatars/2.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+                </label>
+                <label class="account-register-avatar" aria-label="Avatar 3">
+                  <input type="radio" name="avatarId" value="3" aria-label="Avatar 3" required>
+                  <img class="avatar-art" data-avatar="3" src="/avatars/3.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+                </label>
+                <label class="account-register-avatar" aria-label="Avatar 4">
+                  <input type="radio" name="avatarId" value="4" aria-label="Avatar 4" required>
+                  <img class="avatar-art" data-avatar="4" src="/avatars/4.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+                </label>
+                <label class="account-register-avatar" aria-label="Avatar 5">
+                  <input type="radio" name="avatarId" value="5" aria-label="Avatar 5" required>
+                  <img class="avatar-art" data-avatar="5" src="/avatars/5.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+                </label>
+                <label class="account-register-avatar" aria-label="Avatar 6">
+                  <input type="radio" name="avatarId" value="6" aria-label="Avatar 6" required>
+                  <img class="avatar-art" data-avatar="6" src="/avatars/6.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+                </label>
+                <label class="account-register-avatar" aria-label="Avatar 7">
+                  <input type="radio" name="avatarId" value="7" aria-label="Avatar 7" required>
+                  <img class="avatar-art" data-avatar="7" src="/avatars/7.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+                </label>
+                <label class="account-register-avatar" aria-label="Avatar 8">
+                  <input type="radio" name="avatarId" value="8" aria-label="Avatar 8" required>
+                  <img class="avatar-art" data-avatar="8" src="/avatars/8.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+                </label>
+              </div>
+            </fieldset>
+            <p class="account-privacy-summary">Kayıt için aşağıdaki iki ayrı metni inceleyebilirsin. KVKK metni bir açık rıza talebi değil, kişisel veri bilgilendirmesidir.</p>
+            <label class="account-check" for="register-kvkk">
+              <input id="register-kvkk" name="kvkkAcknowledged" type="checkbox" required>
+              <span><a href="#kvkk" data-legal="kvkk">KVKK Aydınlatma Metni</a>'ni okudum ve bilgilendirildim.</span>
+            </label>
+            <label class="account-check" for="register-privacy">
+              <input id="register-privacy" name="privacyAccepted" type="checkbox" required>
+              <span><a href="#privacy" data-legal="privacy">Gizlilik Politikası</a>'nı okudum ve kabul ediyorum.</span>
+            </label>
+            <button class="primary-button" type="submit">Hesap oluştur</button>
+            <button id="open-resend" class="account-text-link" type="button" aria-controls="resend-section">Doğrulama e-postası gelmedi mi?</button>
+          </form>
+        </section>
+
+        <section id="login-section" class="account-section" hidden>
+          <h2>Hesabına giriş yap</h2>
+          <form id="login-form">
+            <label for="login-identifier">Kullanıcı adı veya e-posta</label>
+            <input id="login-identifier" name="identifier" required autocomplete="username">
+            <label for="login-password">Şifre</label>
+            <input id="login-password" name="password" type="password" required autocomplete="current-password">
+            <button id="open-reset" class="account-text-link" type="button" aria-controls="reset-request-section">Şifremi unuttum?</button>
+            <button class="primary-button" type="submit">Giriş yap</button>
+          </form>
+        </section>
+
+        <section id="resend-section" class="account-section" hidden>
+          <h2>Doğrulama e-postası gelmedi mi?</h2>
+          <form id="resend-form">
+            <label for="resend-email">Kayıtlı e-posta adresi</label>
+            <input id="resend-email" name="email" type="email" required autocomplete="email">
+            <button class="secondary-button" type="submit">Doğrulama bağlantısını yeniden gönder</button>
+          </form>
+          <button id="back-from-resend" class="account-text-link account-back-link" type="button">← Kayıt ekranına dön</button>
+        </section>
+
+        <section id="reset-request-section" class="account-section" hidden>
+          <h2>Şifremi unuttum</h2>
+          <form id="reset-request-form">
+            <label for="reset-email">Kayıtlı e-posta adresi</label>
+            <input id="reset-email" name="email" type="email" required autocomplete="email">
+            <button class="secondary-button" type="submit">Şifre sıfırlama bağlantısı gönder</button>
+          </form>
+          <button id="back-from-reset" class="account-text-link account-back-link" type="button">← Giriş ekranına dön</button>
+        </section>
+        <div id="guest-entry" class="account-guest-entry">
+          <p class="subtle">Hesap oluşturmadan da oyun oynayabilirsin. Misafir oyunları kalıcı EXP kazandırmaz.</p>
+          <button id="continue-guest" class="secondary-button" type="button">Misafir Olarak Devam Et</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="account-footer">İyilik Hamlesi · Oyuncu hesabı · <a href="#kvkk" data-legal="kvkk">KVKK</a> · <a href="#privacy" data-legal="privacy">Gizlilik Politikası</a></footer>
+  <dialog id="account-legal-dialog" class="account-legal-dialog" aria-labelledby="account-legal-title">
+    <div class="account-legal-shell">
+      <header class="account-legal-head">
+        <h2 id="account-legal-title">Yasal Bilgilendirme</h2>
+        <button id="account-legal-close" class="ui-close" type="button" aria-label="Metni kapat">×</button>
+      </header>
+      <div id="account-legal-content" class="account-legal-body" tabindex="0"></div>
+    </div>
+  </dialog>
+  <template id="account-kvkk-document">
+    <article class="legal-copy">
+      <h3>Veri sorumlusu</h3>
+      <p>Bu belge yalnızca yerel testler için örnektir. Yayına geçmeden önce hizmetinize uygun metin ve iletişim bilgilerini ekleyin.</p>
+      <p><a href="mailto:privacy@example.invalid">privacy@example.invalid</a></p>
+    </article>
+  </template>
+  <template id="account-privacy-document">
+    <article class="legal-copy">
+      <h3>Hizmet ve kapsam</h3>
+      <p>Bu belge yalnızca yerel testler için örnektir. Yayına geçmeden önce hizmetinize uygun metin ve iletişim bilgilerini ekleyin.</p>
+      <p><a href="mailto:privacy@example.invalid">privacy@example.invalid</a></p>
+    </article>
+  </template>
+  <script defer src="/account-legal.js?v=b4f51b6a1fd99dfd"></script>
+  <script defer src="/release-watch.js?v=d457cf516d3c2342"></script>
+</body>
+</html>

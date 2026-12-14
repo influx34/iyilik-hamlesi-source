@@ -1,0 +1,19 @@
+/* The crown belongs to the verified account role, independent of room host. */
+.avatar-crowned{position:relative;display:inline-flex;flex:none;vertical-align:middle;isolation:isolate;padding-top:9px}
+.avatar-crowned::before{content:"";position:absolute;z-index:3;pointer-events:none;width:82%;height:14px;left:9%;top:0;background:url('/admin-crown.svg') center / contain no-repeat;filter:drop-shadow(0 1px 1px #402b1855)}
+.account-portrait.avatar-crowned{display:grid;overflow:visible;margin-top:23px;padding-top:0}
+.account-portrait.avatar-crowned::before{width:72%;height:49%;left:14%;top:-36%;filter:drop-shadow(0 3px 3px #132d2950)}
+.account-legacy-profile-head .avatar-crowned>img{margin:0}
+.friend-person .avatar-crowned{padding-top:14px}
+.friend-person .avatar-crowned::before{height:21px}
+
+/* Team identities: founder gold; administrator purple; moderator blue. */
+.avatar-role{position:relative;display:inline-flex;flex:none;vertical-align:middle}
+.avatar-role.role-founder{--role-frame:#d7aa3f}
+.avatar-role.role-admin{--role-frame:#9461db}
+.avatar-role.role-moderator{--role-frame:#338cde}
+.avatar-role>img{border:2px solid var(--role-frame);box-shadow:0 0 0 1px color-mix(in srgb,var(--role-frame) 24%,transparent)}
+.account-portrait.avatar-role{display:grid;border-color:var(--role-frame);box-shadow:0 0 0 3px color-mix(in srgb,var(--role-frame) 18%,transparent),0 7px 23px #132d2952}
+.account-portrait.avatar-role>img{border:0;box-shadow:none}
+.account-legacy-profile-head .avatar-crowned{padding-top:30px}
+.account-legacy-profile-head .avatar-crowned::before{height:44px;width:72%;left:14%}

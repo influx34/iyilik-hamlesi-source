@@ -1,0 +1,7 @@
+# Same release for Safari, Chromium and Firefox. Revalidate rather than silently
+# reusing a historical HTML/JS pair. API responses already use no-store.
+/*
+  Cache-Control: no-cache, max-age=0, must-revalidate
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: no-referrer

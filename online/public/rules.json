@@ -1,0 +1,199 @@
+{
+  "sections": [
+    {
+      "title": "1. Oyunun amacı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "İyilik Hamlesi, 2–8 kişiyle oynanan bir şans ve strateji oyunudur. Günlük yaşamdan senaryolarda Davranış Puanı (DP) kazanır veya kaybedersin. Oyunun sonunda en yüksek net DP’ye sahip oyuncu kazanır."
+        },
+        {
+          "type": "p",
+          "text": "Kartlar dürüstlük, yardımlaşma, adalet ve sorumluluk gibi değerlerden ilham alır. Şansla gelen sonuçlar, oyuncuların gerçek hayattaki davranışlarını veya dinî değerini ölçmez."
+        }
+      ]
+    },
+    {
+      "title": "2. Oyun nasıl başlar?",
+      "blocks": [
+        {
+          "type": "bullet",
+          "text": "Oyun başlamadan önce oyuncu sayısı (2–8), senaryo sayısı (en fazla 48) ve sürpriz sıklığı seçilir. Çevrim içi oyunda bu ayarları oda sahibi belirler."
+        },
+        {
+          "type": "bullet",
+          "text": "Senaryo sayısı oyuncu sayısına tam bölünür; herkes eşit sayıda oynar. Çevrim içi oda dolunca oyun başlayabilir. İlk oyuncu rastgele belirlenir."
+        },
+        {
+          "type": "bullet",
+          "text": "Herkes 0 DP ve dört kaynağın her birinden 3 birimle başlar: Zaman, Para, İlim, Sağlık."
+        },
+        {
+          "type": "bullet",
+          "text": "Üç ortak hedef oyun başında açıktır. Puanlar, kaynaklar ve hedef ilerlemeleri ekranda takip edilir."
+        }
+      ]
+    },
+    {
+      "title": "3. Senaryo ve şans kartları",
+      "blocks": [
+        {
+          "type": "bullet",
+          "text": "Sıran geldiğinde senaryo kartını aç; olayı ve A/B/C sonuçlarını oku."
+        },
+        {
+          "type": "bullet",
+          "text": "PAS kullanmayacaksan üç kapalı şans kartını karıştır ve birini seç. Seçtiğin harfi önceden bilemezsin."
+        },
+        {
+          "type": "bullet",
+          "text": "Açılan harfin karşılığı uygulanır: DP kazanabilir, DP kaybedebilir veya kaynak elde edebilirsin. Sonra sıra ilerler."
+        }
+      ]
+    },
+    {
+      "title": "4. PAS seçeneği",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "PAS, A/B/C arasında DP kaybetme ihtimali olan senaryolarda bulunur. Kartta yazan kaynak bedelini, şans kartlarını karıştırmadan önce ödeyebilirsin."
+        },
+        {
+          "type": "p",
+          "text": "PAS kullanırsan kesin +1 DP kazanır ve şans kartı seçmeden turu bitirirsin. Yeterli kaynağın yoksa PAS kullanamazsın. PAS, Cesur Adımlar için biriktirdiğin seriyi sıfırlar."
+        }
+      ]
+    },
+    {
+      "title": "5. Kaynaklar ve davranış puanı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Zaman, Para, İlim ve Sağlık yalnızca oyun içi kaynaklardır. Senaryolardan kazanılır; PAS veya Sürpriz Olay açık artırmalarında harcanabilir."
+        },
+        {
+          "type": "p",
+          "text": "Kaynaklarını sonraki fırsatlar için saklayabilirsin. Negatif DP toplam puanını düşürür. Oyun sonunda kullanılmayan kaynaklar DP’ye dönüştürülmez."
+        }
+      ]
+    },
+    {
+      "title": "6. Sürpriz Olay ve açık artırma",
+      "blocks": [
+        {
+          "type": "bullet",
+          "text": "Her oyuncu başlangıçta seçilen 1, 2 veya 3 senaryoyu tamamladığında Sürpriz Olay açılır. Oyunda en fazla 12 farklı sürpriz oynanır."
+        },
+        {
+          "type": "bullet",
+          "text": "Normal olaylar bir kaynak türü ister ve +3 veya +4 DP verir. Özel olaylar birden fazla kaynak türü ister ve +5 DP verir."
+        },
+        {
+          "type": "bullet",
+          "text": "Teklif vermek isteğe bağlıdır. Karttaki her asgari kaynak miktarını tek başına karşılamalısın; yalnızca kartın istediği türlerden ve elindeki kadar teklif verebilirsin."
+        },
+        {
+          "type": "bullet",
+          "text": "En yüksek toplam kaynak teklifini veren kazanır. Teklif ettiği kaynakları harcar ve kartın DP ödülünü alır. Daha fazla teklif vermek ödülü artırmaz."
+        },
+        {
+          "type": "bullet",
+          "text": "Kaybedenler kaynak harcamaz. Kimse katılmaz veya gereken kaynağa sahip olmazsa kart yanar; kimse puan ya da kaynak kaybetmez."
+        }
+      ]
+    },
+    {
+      "title": "7. Eşit teklifler ve iş birliği",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "İki oyuncu eşit en yüksek teklifi verirse ikisi de kabul ederek iş birliği yapabilir. Her oyuncu kendi teklifinin tamamını harcar ve ödülün tamamını kazanır."
+        },
+        {
+          "type": "p",
+          "text": "Anlaşamazlarsa tekliflerini artırabilirler. Üç veya daha fazla oyuncu eşitse teklif artırma veya gönüllü çekilme ile eşitlik bozulabilir. Tek kişi kalırsa o kazanır; iki kişi kalırsa iş birliği kararı verir."
+        },
+        {
+          "type": "p",
+          "text": "Eşitlik çözülemezse kart yanar ve kimse kaynak harcamaz. Bir olayın tam DP ödülünü en fazla iki oyuncu birlikte alabilir."
+        }
+      ]
+    },
+    {
+      "title": "8. Üç ortak hedef",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Hedef",
+              "Nasıl kazanılır?",
+              "Ödül"
+            ],
+            [
+              "Cesur Adımlar",
+              "Kendi 5 senaryonu art arda PAS kullanmadan tamamla.",
+              "+2 DP"
+            ],
+            [
+              "Kaynakları Değerlendir",
+              "Zaman, Para, İlim ve Sağlık birikimlerini aynı anda sıfırla.",
+              "+4 DP"
+            ],
+            [
+              "Birikim Yarışı",
+              "Tek bir kaynakta ekranda gösterilen hedef sayıya ilk ulaş.",
+              "+15 DP"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Her hedefi ilk tamamlayan alır; aynı oyuncu birden fazla hedef kazanabilir. Hedef puanları yalnızca oyun sonunda eklenir ve kazanılan hedef geri alınmaz."
+        },
+        {
+          "type": "p",
+          "text": "Birikim Yarışı’nda kaynaklar birleştirilmez veya teslim edilmez. Cesur Adımlar’da diğer oyuncuların sıraları seriyi bozmaz."
+        },
+        {
+          "type": "p",
+          "text": "İş birliği sonunda iki oyuncu aynı anda bir hedefi tamamlarsa başlangıç oyuncusundan itibaren masa sırası önceliklidir."
+        }
+      ]
+    },
+    {
+      "title": "9. Çevrim içi süreler",
+      "blocks": [
+        {
+          "type": "bullet",
+          "text": "Bir senaryo turunu tamamlamak için 120 saniyen vardır. Süre dolarsa oyun senin yerine rastgele A/B/C seçer; PAS kullanılmaz."
+        },
+        {
+          "type": "bullet",
+          "text": "Art arda iki kişisel turu zamanında tamamlamazsan koltuğunu bot devralır. Bot, mevcut DP’ni, kaynaklarını ve hedef ilerlemeni koruyarak oyuna devam eder. Zamanında tamamladığın tur hareketsizlik sayacını sıfırlar."
+        },
+        {
+          "type": "bullet",
+          "text": "Açık artırmada teklif süresi 25 saniyedir. En yüksek teklif artık eşitlenemiyorsa sonuç daha erken açıklanabilir. Eşitlik kararlarında 12 saniye vardır; cevap vermemek ittifakı kabul etmek anlamına gelmez."
+        },
+        {
+          "type": "bullet",
+          "text": "Senaryo ve sürpriz sonuçları 5 saniye gösterilir; oyun sonra kendiliğinden devam eder."
+        }
+      ]
+    },
+    {
+      "title": "10. Oyun nasıl biter?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Seçilen senaryolar ve gerekiyorsa son Sürpriz Olay tamamlanınca, kazanılan ortak hedeflerin DP ödülleri eklenir."
+        },
+        {
+          "type": "p",
+          "text": "En yüksek net DP’ye sahip oyuncu kazanır. En yüksek puanda eşitlik varsa oyuncular birlikte kazanır; kalan kaynaklar eşitliği bozmaz."
+        }
+      ]
+    }
+  ]
+}

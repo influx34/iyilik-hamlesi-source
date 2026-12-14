@@ -1,0 +1,56 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ih-local",
+  "main": "online/worker.mjs",
+  "compatibility_date": "2026-10-16",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "GAMES",
+        "class_name": "GameRoom"
+      },
+      {
+        "name": "VOICES",
+        "class_name": "VoiceRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "GameRoom"
+      ]
+    },
+    {
+      "tag": "v2",
+      "new_sqlite_classes": [
+        "VoiceRoom"
+      ]
+    }
+  ],
+  "assets": {
+    "directory": "./online/public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "ACCOUNTS_DB",
+      "database_name": "ih-local-accounts",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "online/migrations"
+    }
+  ],
+  "services": [
+    {
+      "binding": "ACCOUNT_MAILER",
+      "service": "ih-local-mailer"
+    }
+  ],
+  "build": {
+    "command": "node scripts/prepare_online_release.mjs"
+  }
+}

@@ -1,0 +1,2023 @@
+{
+  "manifest": {
+    "sourceFile": "docs/Iyilik_Hamlesi_Kural_Kitapcigi_v1_4.md",
+    "sourceSHA256": "fb45e4703bc26d807ce024651b68760ba35778171b54e485143d9d0d7d2f4c79",
+    "sourceVersion": "İyilik Hamlesi — Oyun Kuralları",
+    "appVersion": "1.4.0",
+    "scenarioCount": 48,
+    "surpriseCount": 12,
+    "chanceCount": 3,
+    "resourceOptionCounts": {
+      "time": 13,
+      "money": 13,
+      "knowledge": 13,
+      "health": 13
+    },
+    "resourceAmountSums": {
+      "time": 22,
+      "money": 25,
+      "knowledge": 24,
+      "health": 22
+    },
+    "negativeCards": 41,
+    "normalSurprises": 8,
+    "specialSurprises": 4,
+    "contentPolicy": "Kart metinleri, A/B/C sonuçları, başlangıç kaynakları, Sürpriz Olay ödülleri ve kaynak maliyetleri korunmuştur. Dijital sürümde negatif DP içermeyen 7 senaryodan PAS kaldırılmıştır.",
+    "pasCount": 41,
+    "initialResources": {
+      "time": 3,
+      "money": 3,
+      "knowledge": 3,
+      "health": 3
+    },
+    "surpriseRewards": {
+      "normal": [
+        3,
+        4
+      ],
+      "special": 5
+    },
+    "pasFreeCount": 7,
+    "pasPolicy": "PAS, sadece A-B-C seçenekleri arasında negatif DP sonucu bulunan senaryo kartlarında bulunur. Negatif DP içermeyen yedi senaryoda PAS yoktur.",
+    "digitalPatch": "Dinamik Birikim Yarışı (+15 DP) ve ortak hedefler korunur. Oyun kitabı oyuncular için sadeleştirilmiştir.",
+    "goalCount": 3,
+    "goalPolicy": "Üç ortak hedefi ilk tamamlayan kazanır. Birikim Yarışı tek kaynak türünde, bu oyunda hesaplanan eşiğe dayanır; DP oyun sonunda eklenir.",
+    "contentRevision": "1.4.0-dynamic-saving-goal",
+    "goalFormula": "6 + ceil((totalScenarios / playerCount) / 5)",
+    "saveCompatibilityNote": "sourceSHA256 eski kayıtlar için sabit tutulan uyumluluk kimliğidir; yeni dosyanın gerçek SHA-256 özeti değildir."
+  },
+  "categories": {
+    "OK": {
+      "name": "Okul ve Eğitim",
+      "icon": "book",
+      "color": "#277b85"
+    },
+    "AH": {
+      "name": "Aile Hayatı",
+      "icon": "home",
+      "color": "#b36847"
+    },
+    "AS": {
+      "name": "Arkadaşlık ve Sosyal İlişkiler",
+      "icon": "people",
+      "color": "#8570a1"
+    },
+    "KT": {
+      "name": "Komşuluk ve Toplumsal Hayat",
+      "icon": "building",
+      "color": "#477e9b"
+    },
+    "ÇS": {
+      "name": "Çevre, Sağlık ve Sorumluluk",
+      "icon": "leaf",
+      "color": "#6b853d"
+    },
+    "İK": {
+      "name": "İbadet, Öğrenme ve Kişisel Gelişim",
+      "icon": "moon",
+      "color": "#b18b2f"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "OK-01",
+      "title": "Sınav Öncesi",
+      "description": "Sınava birkaç dakika kaldı. Bazı arkadaşların son tekrarlarını yaparken bir arkadaşın sınavda kopya kullanmayı teklif ediyor.",
+      "values": "Dürüstlük, emek ve öğrenme.",
+      "category": "OK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Kopya teklifini reddedip son birkaç dakikada konularını tekrar ettin.",
+          "type": "knowledge",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Sınavda bakmak için küçük bir kopya kâğıdı hazırladın.",
+          "type": "dp",
+          "amount": -3
+        },
+        {
+          "letter": "C",
+          "text": "Kopya teklifini reddettin ve arkadaşına da sınava dürüstçe girmesini önerdin.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Kopya teklifini reddettin. Önceden öğrendiğin bir konuyu, sınava hazırlanmakta zorlanan arkadaşına kısaca anlattın.",
+        "cost": {
+          "knowledge": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "OK-02",
+      "title": "Kantin Sırası",
+      "description": "Teneffüste kantine gittin. Sıra oldukça uzun ve herkes bir şeyler almak için bekliyor.",
+      "values": "Adalet, kul hakkına saygı ve yardımlaşma.",
+      "category": "OK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Önündeki öğrencilerin iznini almadan sıranın önüne geçtin.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "B",
+          "text": "Çantandaki yiyeceği yemeye karar verip harçlığını biriktirdin.",
+          "type": "money",
+          "amount": 1
+        },
+        {
+          "letter": "C",
+          "text": "Sıranı beklerken yere bozuk paralarını düşüren arkadaşına yardım ettin.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Kantinde parası az gelen bir arkadaşının eksik kalan küçük tutarını kendi harçlığından tamamladın.",
+        "cost": {
+          "money": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "OK-03",
+      "title": "Kütüphanede Bir Gün",
+      "description": "Öğle arasında okul kütüphanesine gittin. Raflarda çeşitli kitaplar var ve kütüphanede vakit geçirebilirsin.",
+      "values": "Emanet bilinci, ilme değer verme ve ortak eşyalara saygı.",
+      "category": "OK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Yanlış raflara bırakılmış birkaç kitabı görevlinin yardımıyla yerlerine koydun.",
+          "type": "dp",
+          "amount": 1
+        },
+        {
+          "letter": "B",
+          "text": "Merak ettiğin bir konuda kitap okuyup yeni bilgiler öğrendin.",
+          "type": "knowledge",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Bir kitabın sayfalarını karalayıp hiçbir şey olmamış gibi rafa geri koydun.",
+          "type": "dp",
+          "amount": -2
+        }
+      ],
+      "pass": {
+        "text": "Kütüphanenin bölümlerini bildiğin için aradığı kitabı bulamayan bir öğrenciye doğru rafı gösterdin.",
+        "cost": {
+          "knowledge": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "OK-04",
+      "title": "Grup Ödevi",
+      "description": "Öğretmeniniz sınıfı gruplara ayırdı. Birlikte araştırma yapmanız ve gelecek hafta ödevinizi teslim etmeniz gerekiyor.",
+      "values": "Adalet, sorumluluk ve iş birliği.",
+      "category": "OK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Herkesin fikrini dinleyerek görevleri adaletli biçimde paylaştırdın.",
+          "type": "dp",
+          "amount": 3
+        },
+        {
+          "letter": "B",
+          "text": "Ödevin bütün yükünü arkadaşlarına bırakıp sonunda çalışmış gibi kendi adını da yazdırdın.",
+          "type": "dp",
+          "amount": -3
+        },
+        {
+          "letter": "C",
+          "text": "Yapılacak işleri önceden planlayıp çalışmalarınızı zamanında bitirecek bir program hazırladın.",
+          "type": "time",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Grup arkadaşlarının hazırladığı bölümleri incelemek için ek zaman ayırdın; eksikleri kırmadan paylaştın.",
+        "cost": {
+          "time": 2
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "OK-05",
+      "title": "Yeni Öğrenci",
+      "description": "Sınıfınıza yeni bir öğrenci geldi. Teneffüste bahçeye çıktığında henüz kimseyi tanımadığı için biraz çekingen duruyor.",
+      "values": "Merhamet, arkadaşlık ve insan onuruna saygı.",
+      "category": "OK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Yanına gidip kendini tanıttın ve onu arkadaşlarınla oynadığınız oyuna davet ettin.",
+          "type": "dp",
+          "amount": 3
+        },
+        {
+          "letter": "B",
+          "text": "Bahçede arkadaşlarınla ip atlayıp hareketli bir teneffüs geçirdin.",
+          "type": "health",
+          "amount": 1
+        },
+        {
+          "letter": "C",
+          "text": "Yeni öğrenciyle alay edip diğer arkadaşlarını da ona gülmeye çağırdın.",
+          "type": "dp",
+          "amount": -3
+        }
+      ],
+      "pass": {
+        "text": "Teneffüsünün bir bölümünü ayırarak yeni öğrenciye okul bahçesindeki oyun alanlarını tanıttın.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "OK-06",
+      "title": "Okul Kermesi",
+      "description": "Okulunuzda yardım amacıyla bir kermes düzenleniyor. Öğrenciler ve öğretmenler hazırlıklarla ilgileniyor.",
+      "values": "Yardımlaşma, dürüstlük ve başkasının hakkını gözetme.",
+      "category": "OK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Harçlığından bir miktar ayırıp birikim yaptın.",
+          "type": "money",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Kermes alanının hazırlanmasında gönüllü olarak öğretmenlerine yardım ettin.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Satış için hazırlanmış yiyeceklerden birini parasını ödemeden gizlice aldın.",
+          "type": "dp",
+          "amount": -3
+        }
+      ],
+      "pass": {
+        "text": "Kermes sonunda yetişkinlerin yönlendirmesiyle hafif stant malzemelerinin toplanmasına yardım ettin.",
+        "cost": {
+          "health": 2
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "OK-07",
+      "title": "Tahtadaki Hata",
+      "description": "Bir arkadaşın öğretmenin sorusunu cevaplamak için tahtaya çıktı. Çözüm sırasında küçük bir hata yaptı ve heyecanlandı.",
+      "values": "Nezaket, empati ve öğrenme.",
+      "category": "OK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Arkadaşının hatasına güldün ve onu utandırdın.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "B",
+          "text": "Soruda anlamadığın bölümü ders sonrasında araştırıp öğrendin.",
+          "type": "knowledge",
+          "amount": 1
+        },
+        {
+          "letter": "C",
+          "text": "Arkadaşınla alay etmeden onu dinledin ve cesaret verici sözler söyledin.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Dersi daha önce anladığın için arkadaşının takıldığı adımı teneffüste, onun isteğiyle açıkladın.",
+        "cost": {
+          "knowledge": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "OK-08",
+      "title": "Ödev Zamanı",
+      "description": "Öğretmeniniz gelecek hafta için kapsamlı bir ödev verdi. Ödevi tamamlayabilmek için birkaç gününüz var.",
+      "values": "Sorumluluk, dürüstlük ve zamanı verimli kullanma.",
+      "category": "OK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ödevine erkenden başlayıp kendi emeğinle tamamladın.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Arkadaşının ödevini kopyalayıp kendi çalışmanmış gibi öğretmenine teslim ettin.",
+          "type": "dp",
+          "amount": -3
+        },
+        {
+          "letter": "C",
+          "text": "Günlük işlerini düzenli yapabilmek için haftalık çalışma planı hazırladın.",
+          "type": "time",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Ödevde kullanabileceği güvenilir kaynakları araştırmakta zorlanan arkadaşına bildiğin kaynakları önerdin.",
+        "cost": {
+          "knowledge": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "OK-09",
+      "title": "Bilim Şenliği",
+      "description": "Okulunuzda bilim şenliği düzenleniyor. Sınıfınız bir proje hazırlayacak ve herkes farklı görevler üstlenebilecek.",
+      "values": "İlim, yardımlaşma ve sorumluluk.",
+      "category": "OK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Projesini hazırlamakta zorlanan arkadaşına gönüllü olarak yardım ettin.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Projenin konusunu ayrıntılı biçimde araştırıp yeni bilgiler öğrendin.",
+          "type": "knowledge",
+          "amount": 3
+        },
+        {
+          "letter": "C",
+          "text": "Proje malzemelerini önceden düzenleyerek hazırlıklarda zaman kazandın.",
+          "type": "time",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "OK-10",
+      "title": "Spor ve Dayanışma Günü",
+      "description": "Okulunuzda spor ve oyun etkinlikleri düzenleniyor. Bahçede farklı oyunlar oynanıyor ve öğrenciler takımlar oluşturuyor.",
+      "values": "Sağlıklı yaşam, sabır ve yardımlaşma.",
+      "category": "OK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Isınma hareketlerine katılıp gün boyunca düzenli fiziksel etkinlik yaptın.",
+          "type": "health",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Takımının sonraki oyuna hazırlığını önceden tamamlayıp zaman kazandın.",
+          "type": "time",
+          "amount": 1
+        },
+        {
+          "letter": "C",
+          "text": "Oyunun kurallarını bilmeyen bir arkadaşına sabırla yardımcı oldun.",
+          "type": "dp",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "AH-01",
+      "title": "Baban Eve Geldi!",
+      "description": "Baban işten eve döndü. Sen de odandasın ve akşamını geçiriyorsun.",
+      "values": "Anne-babaya saygı, sorumluluk ve ilim.",
+      "category": "AH",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Babanı kapıda karşıladın ve ceketini asmasına yardım ettin.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Yarınki sınavına hazırlanmak için odanda ders çalışıp yeni bilgiler öğrendin.",
+          "type": "knowledge",
+          "amount": 1
+        },
+        {
+          "letter": "C",
+          "text": "Baban senden küçük bir yardım istedi fakat onu duyduğun hâlde telefonla oynamaya devam ettin.",
+          "type": "dp",
+          "amount": -1
+        }
+      ],
+      "pass": {
+        "text": "Dersine geçmeden önce babanın gününün nasıl geçtiğini dinlemek için kısa bir zaman ayırdın.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AH-02",
+      "title": "Masadaki Harçlık",
+      "description": "Harçlığını saymak için masaya oturdun. Masanın üzerinde kardeşinin unuttuğu bir miktar para da var.",
+      "values": "Emanet bilinci, dürüstlük ve tutumluluk.",
+      "category": "AH",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Kardeşinin parasından habersizce bir miktar alıp kendi harçlığına kattın.",
+          "type": "dp",
+          "amount": -3
+        },
+        {
+          "letter": "B",
+          "text": "Kendi harçlığından gereksiz harcamaları azaltarak para biriktirdin.",
+          "type": "money",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Masada unutulan parayı kardeşine geri verdin.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Kendi harçlığından küçük bir miktar ayırarak kardeşinle ortak kullanacağınız bir okul malzemesi aldın.",
+        "cost": {
+          "money": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AH-03",
+      "title": "Akşam Sofrası",
+      "description": "Akşam yemeği vakti geldi. Ailen sofrayı hazırlıyor ve herkes yemek için bir araya geliyor.",
+      "values": "Aile içi yardımlaşma, başkasının hakkına saygı ve sağlıklı yaşam.",
+      "category": "AH",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sağlıklı ve dengeli beslenmeye dikkat ederek yemeğini yedin.",
+          "type": "health",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Kardeşinin tabağında beğendiğin yemeği görünce izin almadan onun payını aldın.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "C",
+          "text": "Sofranın hazırlanmasına ve yemek sonrasında toplanmasına gönüllü olarak yardım ettin.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Yemekten sonra sofrada kalan hafif eşyaları toplayarak aile büyüklerinin işini kolaylaştırdın.",
+        "cost": {
+          "health": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AH-04",
+      "title": "Hafta Sonu Planı",
+      "description": "Hafta sonu geldi. Ailenle ve kardeşlerinle birlikte güzel vakit geçirmek için plan yapıyorsunuz.",
+      "values": "Saygı, hoşgörü, aile birliği ve sağlıklı yaşam.",
+      "category": "AH",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Herkesin fikrini dinleyip ailece keyif alabileceğiniz bir etkinlik seçilmesine yardımcı oldun.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Ailenle açık havada uzun bir yürüyüş yaparak hareketli bir gün geçirdin.",
+          "type": "health",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Oynamak istediğin oyun seçilmeyince kardeşine bağırıp onu oyundan uzaklaştırdın.",
+          "type": "dp",
+          "amount": -2
+        }
+      ],
+      "pass": {
+        "text": "Kendi oyun sürenin bir bölümünü ayırıp küçük kardeşinin hafta sonuyla ilgili önerisini dinledin.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AH-05",
+      "title": "Bayram Sabahı",
+      "description": "Bayram sabahı geldi! Akrabalarınızla bayramlaşıyor, büyüklerinizi ziyaret ediyor ve bayram harçlığı alıyorsunuz.",
+      "values": "Akrabalık bağları, büyüklere saygı, dürüstlük ve tutumluluk.",
+      "category": "AH",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Kardeşinin aldığı bayram harçlığından habersizce para aldın.",
+          "type": "dp",
+          "amount": -3
+        },
+        {
+          "letter": "B",
+          "text": "Ziyaret ettiğiniz büyüklerinle ilgilenip onlarla sohbet ederek gönüllerini hoş tuttun.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Aldığın bayram harçlığının büyük bölümünü harcamayıp biriktirdin.",
+          "type": "money",
+          "amount": 3
+        }
+      ],
+      "pass": {
+        "text": "Bayram harçlığından bir miktar ayırıp ziyarete gittiğiniz evdeki küçük bir çocuğa mütevazı bir hediye verdin.",
+        "cost": {
+          "money": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AH-06",
+      "title": "Misafir Geliyor!",
+      "description": "Ailenize akşam misafir gelecek. Evde hazırlıklar başladı ve herkes yapılacak işlerle ilgileniyor.",
+      "values": "Misafirperverlik, dürüstlük, sorumluluk ve zamanı verimli kullanma.",
+      "category": "AH",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Misafirler gelmeden önce evin toparlanmasında ailene gönüllü olarak yardım ettin.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Hazırlık sırasında yanlışlıkla kırdığın bardağın suçunu kardeşine attın.",
+          "type": "dp",
+          "amount": -3
+        },
+        {
+          "letter": "C",
+          "text": "Kendi sorumluluğundaki hazırlıkları önceden planlayıp erkenden tamamladın.",
+          "type": "time",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Misafirlerin kullanacağı alanı hazırlamak için taşıyabileceğin hafif eşyaları yerine yerleştirdin.",
+        "cost": {
+          "health": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AH-07",
+      "title": "Hasta Kardeşin",
+      "description": "Kardeşin hastalandı ve evde dinleniyor. Bir süre sessizliğe ve ilgiye ihtiyacı var.",
+      "values": "Merhamet, kardeşlik, duyarlılık ve sağlıklı yaşam.",
+      "category": "AH",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Kardeşine su götürüp ihtiyaçlarıyla ilgilendin ve rahatça dinlenmesine yardımcı oldun.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Sen de sağlığına dikkat ederek yeterince dinlendin ve temizlik alışkanlıklarını sürdürdün.",
+          "type": "health",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Kardeşinin dinlenmesi gerektiğini bildiğin hâlde inadına yüksek sesle müzik açıp onu rahatsız ettin.",
+          "type": "dp",
+          "amount": -2
+        }
+      ],
+      "pass": {
+        "text": "Kardeşinin dinlenmesini bölmeden ihtiyaçlarını sormak ve ona eşlik etmek için zaman ayırdın.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AH-08",
+      "title": "Ailenle Pazardasın!",
+      "description": "Ailenle birlikte pazara gittin. Alışveriş listesindeki ürünleri alıyor ve tezgâhları dolaşıyorsunuz.",
+      "values": "Dürüstlük, yardımlaşma, tutumluluk ve kul hakkına saygı.",
+      "category": "AH",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Alışveriş bittikten sonra poşetleri taşımakta ailene yardım ettin.",
+          "type": "dp",
+          "amount": 1
+        },
+        {
+          "letter": "B",
+          "text": "Harçlığınla almayı düşündüğün ancak ihtiyacın olmayan bir üründen vazgeçip paranı biriktirdin.",
+          "type": "money",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Satıcının yanlışlıkla fazla para üstü verdiğini fark edip fazlasını geri verdin.",
+          "type": "dp",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "AS-01",
+      "title": "Çizim Defterinin Sırrı",
+      "description": "Arkadaşın kendi hazırladığı çizgi romanı sana gösterdi. Ancak tamamlanana kadar başka kimsenin görmesini istemiyor.",
+      "values": "Güvenilirlik, emanete saygı ve ilim.",
+      "category": "AS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Arkadaşının isteğine saygı gösterip çizimlerini izinsiz kimseye göstermedin.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Çizimlerin fotoğrafını çekip arkadaşından izin almadan grup sohbetinde paylaştın.",
+          "type": "dp",
+          "amount": -3
+        },
+        {
+          "letter": "C",
+          "text": "Arkadaşınla birlikte yeni çizim teknikleri araştırıp daha önce bilmediğin şeyler öğrendin.",
+          "type": "knowledge",
+          "amount": 1
+        }
+      ],
+      "pass": {
+        "text": "Arkadaşının çizimlerini başkalarıyla paylaşmadan, çalışmasını geliştirebilmesi için dikkatle dinleyip yapıcı bir öneride bulundun.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AS-02",
+      "title": "Buluşma Saati",
+      "description": "Arkadaşlarınla hafta sonu buluşmak için sözleştiniz. Buluşmadan önce evde tamamlaman gereken işler de var.",
+      "values": "Sözünde durma, sorumluluk, başkalarının zamanına saygı.",
+      "category": "AS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Yapman gereken işleri önceden planlayıp tamamladın ve buluşmaya ayırabileceğin boş zaman oluşturdun.",
+          "type": "time",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Buluşmaya gelemeyeceğini bildiğin hâlde arkadaşlarına haber vermeyip onları boş yere beklettin.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "C",
+          "text": "Gecikeceğini anlayınca arkadaşlarına önceden haber verdin ve özür diledin.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Arkadaşlarını bekletmemek için buluşma öncesinde hazırlanıp yola çıkmaya yeterli zaman ayırdın.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AS-03",
+      "title": "Küçük Bir Hediye",
+      "description": "Bir arkadaşınızın doğum günü yaklaşıyor. Arkadaş grubunuz onun için küçük bir sürpriz hazırlamaya karar verdi.",
+      "values": "Nezaket, dostluk, emeğe saygı ve tutumluluk.",
+      "category": "AS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bir arkadaşının el emeğiyle hazırladığı hediyeyi herkesin önünde küçümseyip onunla alay ettin.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "B",
+          "text": "Pahalı bir hediye almak yerine kendi hazırladığın güzel bir kartla arkadaşını kutladın ve harçlığını biriktirdin.",
+          "type": "money",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Arkadaşlarının hazırladığı sürprize katkıda bulundun ve doğum günü olan arkadaşını içtenlikle kutladın.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Arkadaşlarının hazırladığı ortak hediyeye bütçene uygun küçük bir katkıda bulundun.",
+        "cost": {
+          "money": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AS-04",
+      "title": "Mahalle Turnuvası",
+      "description": "Arkadaşlarınla mahallede bir futbol turnuvası düzenlediniz. Maç oldukça çekişmeli geçiyor ve herkes kazanmak istiyor.",
+      "values": "Dürüstlük, adalet, centilmenlik ve sağlıklı yaşam.",
+      "category": "AS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Takımınla birlikte adil oynadın ve tartışmalı bir pozisyonda kurallara uydun.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Topun çizgiden çıktığını gördüğün hâlde rakiplerini kandırıp oyuna devam ettin.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "C",
+          "text": "Maçtan önce ısınma hareketleri yapıp arkadaşlarınla hareketli bir oyun oynadın.",
+          "type": "health",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Turnuva sonrasında saha kenarındaki topları ve hafif malzemeleri toplayarak düzenlemeye yardımcı oldun.",
+        "cost": {
+          "health": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AS-05",
+      "title": "Yanlış Anlaşılma",
+      "description": "Bir arkadaşının söylediği sözü yanlış anlayınca aranızda küçük bir kırgınlık oluştu. İkiniz de bu duruma üzülüyorsunuz.",
+      "values": "Empati, güzel iletişim, doğruluk ve hoşgörü.",
+      "category": "AS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Arkadaşını dikkatlice dinledin, yanlış anladığını fark edince özür diledin.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Günlük işlerini erkenden bitirip arkadaşınla sakin bir şekilde konuşabilmek için boş zaman oluşturdun.",
+          "type": "time",
+          "amount": 1
+        },
+        {
+          "letter": "C",
+          "text": "Arkadaşının ne demek istediğini öğrenmeden onun hakkında diğer arkadaşlarına yanlış şeyler anlattın.",
+          "type": "dp",
+          "amount": -3
+        }
+      ],
+      "pass": {
+        "text": "Yanlış anlaşılmayı büyütmemek için arkadaşının ne demek istediğini sakin sakin anlatmasına zaman ayırdın.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AS-06",
+      "title": "Arkadaşlarla Gezi Planı",
+      "description": "Arkadaşlarınla hafta sonu birlikte bir etkinliğe katılmak istiyorsunuz. Bazı etkinlikler ücretli, bazıları ise ücretsiz.",
+      "values": "Adalet, kul hakkı, arkadaşlık ve tutumluluk.",
+      "category": "AS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Herkesin maddi imkânını düşünerek birlikte katılabileceğiniz uygun bir etkinlik seçilmesine yardımcı oldun.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Ücretli bir etkinlik yerine ücretsiz bir etkinliğe katılıp harçlığından bir miktar para biriktirdin.",
+          "type": "money",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Ortak masraflar için arkadaşlarından toplanan paranın bir kısmını izinsiz kendine harcadın.",
+          "type": "dp",
+          "amount": -3
+        }
+      ],
+      "pass": {
+        "text": "Birlikte katılacağınız etkinliğin ortak masraflarına bütçene uygun küçük bir katkıda bulundun.",
+        "cost": {
+          "money": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AS-07",
+      "title": "Bisiklet Turu",
+      "description": "Arkadaşlarınla birlikte bisiklet turu yapmaya karar verdiniz. Parkın çevresindeki bisiklet yollarında dolaşıyorsunuz.",
+      "values": "Yardımlaşma, başkalarının güvenliğine saygı ve sağlıklı yaşam.",
+      "category": "AS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Gruptaki bir arkadaşın yorulunca onu geride bırakmayıp herkesin birlikte ilerlemesine yardımcı oldun.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Güvenlik kurallarına dikkat ederek, kaskını takıp uygun yollarda bisiklet sürdün.",
+          "type": "health",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Yolda yürüyen insanları korkutmak için onların çok yakınından hızla geçtin.",
+          "type": "dp",
+          "amount": -3
+        }
+      ],
+      "pass": {
+        "text": "Bisiklet turu sonunda bisikletlerin güvenli park alanına yerleştirilmesine yardım ettin.",
+        "cost": {
+          "health": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "AS-08",
+      "title": "Birlikte Öğreniyoruz!",
+      "description": "Arkadaşlarından biri yeni bir hobi edinmiş ve öğrendiklerini seninle paylaşmak istiyor. Sen de onunla birlikte yeni şeyler keşfetmeye karar verdin.",
+      "values": "İlim, paylaşma, teşekkür etme ve yardımlaşma.",
+      "category": "AS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Arkadaşınla birlikte yeni bir beceri öğrenmek için araştırma yaptın ve uygulamalar denedin.",
+          "type": "knowledge",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Arkadaşının öğrenmekte zorlandığı bir bölümü sabırla ona anlattın.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Yeni öğrendiklerini seninle paylaştığı için arkadaşına teşekkür edip onu cesaretlendirdin.",
+          "type": "dp",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "KT-01",
+      "title": "Yeni Komşular",
+      "description": "Apartmanınıza yeni bir aile taşınıyor. Eşyalarını yerleştirmeye çalışıyorlar ve henüz mahalleyi pek tanımıyorlar.",
+      "values": "Komşuluk, yardımlaşma, doğruluk ve zamanı verimli kullanma.",
+      "category": "KT",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Komşularınla tanışıp taşıyabileceğin hafif eşyalar konusunda onlara yardım ettin.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Kendi sorumluluklarını önceden tamamlayıp hafta sonu için boş zaman oluşturdun.",
+          "type": "time",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Yeni komşular hakkında doğru olmadığını bildiğin söylentileri diğer komşulara anlattın.",
+          "type": "dp",
+          "amount": -2
+        }
+      ],
+      "pass": {
+        "text": "Yeni komşularına yakındaki marketi ve otobüs durağını tarif etmek için biraz vakit ayırdın.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "KT-02",
+      "title": "Akşamın Sessizliği",
+      "description": "Akşam oldu. Apartmanda bazı komşular dinleniyor, bazı çocuklar da ertesi gün okula gitmek için uyumaya hazırlanıyor.",
+      "values": "Komşu hakkı, başkalarına saygı, duyarlılık ve sağlıklı yaşam.",
+      "category": "KT",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Düzenli uyku alışkanlığına dikkat edip zamanında dinlenmeye çekildin.",
+          "type": "health",
+          "amount": 1
+        },
+        {
+          "letter": "B",
+          "text": "Komşuların rahatsız olduğunu bildiğin hâlde apartman koridorunda yüksek sesle bağırarak oyun oynadın.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "C",
+          "text": "Dinlenen komşularını rahatsız etmemek için müziğin sesini azaltıp arkadaşlarını da sessiz olmaya davet ettin.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Evdeki oyunun sesini azaltıp kimseyi rahatsız etmeyecek yeni bir etkinlik planlamak için vakit ayırdın.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "KT-03",
+      "title": "Otobüsteki Yolculuk",
+      "description": "Ailenle otobüse bindin. Otobüs giderek kalabalıklaşıyor. Yeni yolcular biniyor ve bazıları ayakta yolculuk ediyor.",
+      "values": "Saygı, merhamet, toplumsal sorumluluk ve ilim.",
+      "category": "KT",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Çantanı yanındaki boş koltuğa koyup ayakta duran insanların oturmasına engel oldun.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "B",
+          "text": "Yolculuk sırasında yanında getirdiğin bilim kitabını okuyup yeni bilgiler öğrendin.",
+          "type": "knowledge",
+          "amount": 1
+        },
+        {
+          "letter": "C",
+          "text": "Ayakta durmakta zorlanan yaşlı bir yolcuyu fark edip ona yer verdin.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Yolculuk sırasında aile büyüğünün taşıdığı hafif eşyayı tutarak otobüste daha rahat yerleşmesine yardımcı oldun.",
+        "cost": {
+          "health": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "KT-04",
+      "title": "Mahallede Bir Söylenti",
+      "description": "Mahalledeki parkın tamamen kapatılacağına dair bir söylenti yayılıyor. Bazı arkadaşların buna inanmış, bazıları ise haberin doğruluğundan emin değil.",
+      "values": "Doğruluk, güvenilirlik, sorumluluk ve araştırma bilinci.",
+      "category": "KT",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Parkla ilgili bilgileri güvenilir kaynaklardan araştırıp duyuruların nasıl doğrulanacağını öğrendin.",
+          "type": "knowledge",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Söylentinin yanlış olduğunu öğrenince doğru bilgiyi arkadaşlarınla paylaşarak gereksiz endişeyi önledin.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Haberin yanlış olduğunu bildiğin hâlde insanları telaşlandırmak için söylentiyi yaymaya devam ettin.",
+          "type": "dp",
+          "amount": -2
+        }
+      ],
+      "pass": {
+        "text": "Parkla ilgili resmî açıklamaları nereden kontrol edebileceklerini arkadaşlarına gösterdin.",
+        "cost": {
+          "knowledge": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "KT-05",
+      "title": "Mahalledeki Paylaşım Dolabı",
+      "description": "Mahalle kültür merkezine ihtiyaç sahipleri için bir paylaşım dolabı yerleştirildi. İnsanlar kullanabilecekleri kitapları, oyuncakları ve çeşitli eşyaları buraya bırakıyor.",
+      "values": "Paylaşma, yardımseverlik, emanet bilinci ve tutumluluk.",
+      "category": "KT",
+      "options": [
+        {
+          "letter": "A",
+          "text": "İyi durumdaki kitaplarından birkaçını paylaşım dolabına bırakarak başkalarının faydalanmasını sağladın.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Başkasının ihtiyaç sahipleri için bıraktığı bir oyuncağı, ihtiyacın olmadığı hâlde gizlice alıp götürdün.",
+          "type": "dp",
+          "amount": -3
+        },
+        {
+          "letter": "C",
+          "text": "İleride ihtiyaç sahiplerine yardım edebilmek için harçlığının bir bölümünü biriktirdin.",
+          "type": "money",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Harçlığının bir kısmıyla yeni bir defter alarak ihtiyaç sahipleri için paylaşım dolabına bıraktın.",
+        "cost": {
+          "money": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "KT-06",
+      "title": "Mahalle Kitap Takası",
+      "description": "Mahallenizde bir kitap takas etkinliği düzenleniyor. İnsanlar okudukları kitapları getirerek başkalarının kitaplarıyla değiştirebiliyor.",
+      "values": "Dürüstlük, sözünde durma, nezaket ve tutumluluk.",
+      "category": "KT",
+      "options": [
+        {
+          "letter": "A",
+          "text": "İhtiyacın olan bir kitabı satın almak yerine kendi kitabınla takas ettin ve kitap için ayırdığın harçlığı biriktirdin.",
+          "type": "money",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Etkinliği düzenleyen gönüllülere teşekkür edip kitapların düzenlenmesine yardımcı oldun.",
+          "type": "dp",
+          "amount": 1
+        },
+        {
+          "letter": "C",
+          "text": "Bir kitapla takas yapmak üzere söz vermene rağmen kendi kitabını bırakmadan başkasının kitabını gizlice alıp götürdün.",
+          "type": "dp",
+          "amount": -2
+        }
+      ],
+      "pass": {
+        "text": "Etkinlik sonunda kitapları sahiplerine ve raflarına ayırmak için biraz vakit ayırdın.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "KT-07",
+      "title": "Parkta Bir Yürüyüş",
+      "description": "Ailenle mahalle parkına gittin. Parkta yürüyüş yapan insanlar var. Yaşlı bir komşunuz da yavaş yavaş yürümeye çalışıyor.",
+      "values": "Büyüklere saygı, merhamet, nezaket ve sağlıklı yaşam.",
+      "category": "KT",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Yavaş yürüdüğü için komşunuzla alay edip onun taklidini yaptın.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "B",
+          "text": "Parkın yürüyüş yolunda düzenli ve tempolu bir yürüyüş yaptın.",
+          "type": "health",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Yorulduğunu fark ettiğin komşunuza yakındaki boş bankı gösterip oturmasına yardımcı oldun.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Yorulan komşunun rahat ilerleyebilmesi için yanında yavaş yürüyerek ona eşlik ettin.",
+        "cost": {
+          "health": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "KT-08",
+      "title": "Mahalle Dayanışma Günü",
+      "description": "Mahallenizde komşuların tanışması ve birlikte vakit geçirmesi için bir dayanışma günü düzenleniyor. Gönüllüler çeşitli etkinlikler hazırlıyor.",
+      "values": "Komşuluk, dayanışma, nezaket, yardımlaşma ve zamanı verimli kullanma.",
+      "category": "KT",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Etkinliğe ilk kez gelen komşulara yapılacak faaliyetleri anlatarak kendilerini rahat hissetmelerine yardımcı oldun.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Hazırlıklarda görev alan komşularına yardım edip herkesin işinin kolaylaşmasına katkı sağladın.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Günlük sorumluluklarını önceden bitirip etkinliğe katılmak için kendine boş zaman oluşturdun.",
+          "type": "time",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "ÇS-01",
+      "title": "Sahilde Bir Gün",
+      "description": "Ailenle deniz kenarına gittin. Sahilde yürüyüş yapan insanlar var. Kumların üzerinde bazı yiyecek ambalajları ve çöpler dikkatini çekiyor.",
+      "values": "Çevre temizliği, sorumluluk ve sağlıklı yaşam.",
+      "category": "ÇS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bir yetişkinin gözetiminde güvenle toplanabilecek çöpleri uygun çöp kutularına attın.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Yediğin yiyeceğin ambalajını çöp kutusuna atmak yerine kumsala bıraktın.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "C",
+          "text": "Sahil boyunca ailenle uzun bir yürüyüş yaparak hareketli bir gün geçirdin.",
+          "type": "health",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Sahildeki çöp kutusunun yerini arayan bir ziyaretçiye yardımcı olmak için kısa bir zaman ayırdın.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "ÇS-02",
+      "title": "Boşa Akan Su",
+      "description": "Sabah okula hazırlanıyorsun. Banyoda işlerini bitirirken musluğun açık kaldığını fark ettin.",
+      "values": "İsraftan kaçınma, doğal kaynakları koruma ve zamanı verimli kullanma.",
+      "category": "ÇS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Suyu artık kullanmadığın hâlde musluğu bilerek açık bırakıp gitmeye devam ettin.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "B",
+          "text": "Musluğu kapatarak gereksiz su tüketimini önledin.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Okul çantanı ve kıyafetlerini önceki akşamdan hazırladığın için sabah kendine fazladan zaman kazandırdın.",
+          "type": "time",
+          "amount": 1
+        }
+      ],
+      "pass": {
+        "text": "Daha önce öğrendiğin su tasarrufu yöntemlerini ailene anlatarak evde suyu daha dikkatli kullanmanıza katkı sağladın.",
+        "cost": {
+          "knowledge": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "ÇS-03",
+      "title": "Susayan Kedi",
+      "description": "Sıcak bir yaz gününde ailenle dışarı çıktın. Apartmanınızın bahçesinde susamış gibi görünen bir kediyle karşılaştın.",
+      "values": "Hayvanlara merhamet, canlılara saygı ve sağlıklı yaşam.",
+      "category": "ÇS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ailenden izin alarak uygun bir kaba temiz su koyup kedinin ulaşabileceği güvenli bir yere bıraktın.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Kediyi korkutmak için onu bilerek kovalayıp rahatsız ettin.",
+          "type": "dp",
+          "amount": -3
+        },
+        {
+          "letter": "C",
+          "text": "Ailenle birlikte mahallede yürüyüş yaparak açık havada hareket ettin.",
+          "type": "health",
+          "amount": 1
+        }
+      ],
+      "pass": {
+        "text": "Ailenin izniyle temiz su koymak için uygun bir kap satın alıp kedinin ulaşabileceği güvenli bir yere bıraktın.",
+        "cost": {
+          "money": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "ÇS-04",
+      "title": "Piknikten Sonra",
+      "description": "Ailenle güzel bir piknik yaptınız. Yemekler yenildi ve artık eve dönme vakti geldi. Piknik alanında kalan yiyecekler ve ambalajlar bulunuyor.",
+      "values": "İsraftan kaçınma, nimetlere saygı, çevre temizliği ve tutumluluk.",
+      "category": "ÇS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Kalan yiyeceklerin uygun şekilde saklanmasına yardımcı oldun ve çöpleri toplayarak çevreyi temiz bıraktın.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Yiyebileceğinden çok daha fazla yemek aldın ve kalan yiyecekleri bilerek çöpe attın.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "C",
+          "text": "Pikniğe evden su ve yiyecek getirerek gereksiz alışveriş yapmadın, harçlığını biriktirdin.",
+          "type": "money",
+          "amount": 1
+        }
+      ],
+      "pass": {
+        "text": "Yetişkinlerin gösterdiği güvenli alandaki hafif yiyecek kaplarını toplama noktasına taşıdın.",
+        "cost": {
+          "health": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "ÇS-05",
+      "title": "Defterde Kalan Sayfalar",
+      "description": "Okul dönemi sona erdi. Eski defterlerini düzenlerken bazılarında hâlâ kullanılabilecek çok sayıda boş sayfa olduğunu gördün.",
+      "values": "İsraftan kaçınma, çevre bilinci, sorumluluk ve ilim.",
+      "category": "ÇS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Kullanılabilecek boş sayfaları ayırıp yeni bir not defteri hazırladın.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Kullanılabilecek sayfaları sırf eğlence olsun diye yırtıp çöpe attın.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "C",
+          "text": "Kâğıdın nasıl üretildiğini ve geri dönüşümün doğaya faydalarını araştırıp yeni bilgiler öğrendin.",
+          "type": "knowledge",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Boş sayfaları yeniden değerlendirme yöntemini bir arkadaşına göstererek onun da kâğıt israfını azaltmasına yardımcı oldun.",
+        "cost": {
+          "knowledge": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "ÇS-06",
+      "title": "Eski Oyuncaklara Yeni Hayat",
+      "description": "Odanı düzenlerken artık oynamadığın ancak hâlâ iyi durumda olan oyuncaklar buldun. Bunları nasıl değerlendirebileceğini düşünüyorsun.",
+      "values": "Paylaşma, başkasının hakkına saygı, eşyaları değerlendirme ve tutumluluk.",
+      "category": "ÇS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sağlam oyuncaklarından birini ihtiyaç sahibi bir çocuğa hediye etmek için ailene danışıp bağışladın.",
+          "type": "dp",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Ailenin izniyle kullanmadığın oyuncaklarından birini ikinci el eşya etkinliğinde satıp kazandığın parayı biriktirdin.",
+          "type": "money",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Kardeşinin hâlâ severek oynadığı bir oyuncağını, ona kızdığın için bilerek kırdın.",
+          "type": "dp",
+          "amount": -3
+        }
+      ],
+      "pass": {
+        "text": "Ailenin izniyle eski bir oyuncağın eksik, güvenli parçasını temin ederek tekrar kullanılmasını sağladın.",
+        "cost": {
+          "money": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "ÇS-07",
+      "title": "Mahalle Bahçesi",
+      "description": "Mahallenizde çocukların ve büyüklerin birlikte çalışabileceği küçük bir bahçe hazırlanıyor. Komşularınız bu alana çeşitli çiçekler ve fidanlar dikmeyi planlıyor.",
+      "values": "Çevreyi koruma, dayanışma, sorumluluk, ilim ve yardımlaşma.",
+      "category": "ÇS",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bahçeye dikilecek bitkilerin nasıl yetiştirildiğini ve bakımlarının nasıl yapıldığını araştırıp öğrendin.",
+          "type": "knowledge",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Bahçe çalışması için kendi sorumluluğundaki hazırlıkları önceden tamamlayarak kendine boş zaman oluşturdun.",
+          "type": "time",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Yetişkinlerin yönlendirmesiyle fidan dikimine katıldın ve bitkilerin bakımında gönüllü olarak yardım ettin.",
+          "type": "dp",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "İK-01",
+      "title": "Teravih Akşamı",
+      "description": "Ramazan ayındasınız. Arkadaşların seni teravih namazına davet etti. Ancak yarın okulda önemli bir sınavın da var.",
+      "values": "İbadet bilinci, dürüstlük, ilim ve sorumluluk.",
+      "category": "İK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Arkadaşlarınla birlikte teravih namazına gittin.",
+          "type": "dp",
+          "amount": 3
+        },
+        {
+          "letter": "B",
+          "text": "Evde kalıp yarınki sınavına kapsamlı biçimde hazırlandın.",
+          "type": "knowledge",
+          "amount": 3
+        },
+        {
+          "letter": "C",
+          "text": "Ailene teravihe gideceğini söyleyip onları kandırarak başka bir yerde oyun oynadın.",
+          "type": "dp",
+          "amount": -2
+        }
+      ],
+      "pass": {
+        "text": "Sınav hazırlığını aksatmadan ve ailene danışarak ibadete de vakit ayırabileceğin bir akşam planı yaptın.",
+        "cost": {
+          "time": 2
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "İK-02",
+      "title": "Sabahın İlk Saatleri",
+      "description": "Hafta sonu sabahı erkenden uyandın. Gün içinde hem sorumlulukların hem de yapmak istediğin şeyler var.",
+      "values": "İbadet bilinci, doğruluk, öz disiplin ve zamanı verimli kullanma.",
+      "category": "İK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Günlük işlerini önceden planlayarak kendine fazladan boş zaman oluşturdun.",
+          "type": "time",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Ailenin senden istediği bir işi yapmadığın hâlde yaptığını söyleyerek onları kandırdın.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "C",
+          "text": "Sabah namazını kılarak güne ibadetle başladın.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Sabah yapacağın işlerden önce aile bireylerinin hazırlığına küçük bir yardım için zaman ayırdın.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "İK-03",
+      "title": "Bu Bilgi Doğru mu?",
+      "description": "İnternette dinî bir konuda dikkat çekici bir bilgiyle karşılaştın. Bazı kişiler bu bilgiyi paylaşıyor ancak doğruluğundan emin değilsin.",
+      "values": "Doğruluk, araştırma bilinci, güvenilirlik ve ilim.",
+      "category": "İK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Paylaşılan bilginin yanlış olduğunu öğrendiğin hâlde başkalarının da inanması için yaymaya devam ettin.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "B",
+          "text": "Bilginin kaynağını araştırdın, güvenilir kaynaklara başvurdun ve yeni bilgiler öğrendin.",
+          "type": "knowledge",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Doğruluğundan emin olmadığın bilgiyi paylaşmadın ve arkadaşlarına da önce araştırmalarını önerdin.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Daha önce öğrendiğin kaynak doğrulama yöntemini kullanarak şüpheli bilginin neden hemen paylaşılmaması gerektiğini bir arkadaşına açıkladın.",
+        "cost": {
+          "knowledge": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "İK-04",
+      "title": "Birikim Yapmayı Öğreniyorum",
+      "description": "Uzun zamandır almak istediğin bir eşya için harçlığını biriktirmeye başladın. Bir arkadaşın da senin nasıl birikim yaptığını merak ediyor.",
+      "values": "Tutumluluk, ölçülü yaşama, nezaket ve paylaşma.",
+      "category": "İK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Arkadaşına harçlığını planlamayı ve gereksiz harcamalardan kaçınmayı anlattın.",
+          "type": "dp",
+          "amount": 1
+        },
+        {
+          "letter": "B",
+          "text": "İhtiyacın olmayan bazı alışverişlerden vazgeçip harçlığından bir miktar daha biriktirdin.",
+          "type": "money",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Arkadaşını, senden daha az harçlık aldığı için küçümseyip onunla alay ettin.",
+          "type": "dp",
+          "amount": -2
+        }
+      ],
+      "pass": {
+        "text": "Bildiğin basit bütçe oluşturma yöntemini arkadaşına anlatarak onun da harçlığını planlamasına yardımcı oldun.",
+        "cost": {
+          "knowledge": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "İK-05",
+      "title": "Öfkeni Kontrol Et!",
+      "description": "Evde kardeşinle birlikte bir oyun oynuyorsun. Oyun sırasında bir anlaşmazlık çıktı ve sinirlenmeye başladın.",
+      "values": "Sabır, öfke kontrolü, kardeşlik ve güzel iletişim.",
+      "category": "İK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Kardeşine öfkeyle bağırıp onu kırıcı sözlerle üzdün.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "B",
+          "text": "Bir süre ara verip sakinleşmek için dinlendin ve kendini toparladın.",
+          "type": "health",
+          "amount": 1
+        },
+        {
+          "letter": "C",
+          "text": "Sakin bir şekilde konuşarak anlaşmazlığı çözdün ve oyuna devam ettiniz.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Oyuna kısa bir ara verip kardeşinin düşüncesini sakince dinlemek için zaman ayırdın.",
+        "cost": {
+          "time": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "İK-06",
+      "title": "Gönüllü Olma Sözü",
+      "description": "Mahallenizde çocuklara yönelik bir yardım etkinliği düzenlenecek. Sen de hazırlıklara yardımcı olmak için gönüllü oldun.",
+      "values": "Sözünde durma, sorumluluk, yardımlaşma ve zamanı verimli kullanma.",
+      "category": "İK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Yardım edeceğine söz verdiğin hâlde, haber vermeden ve geçerli bir mazeretin olmadan etkinliğe katılmadın.",
+          "type": "dp",
+          "amount": -2
+        },
+        {
+          "letter": "B",
+          "text": "Günlük sorumluluklarını önceden tamamlayarak etkinliğe ayırabileceğin boş zaman oluşturdun.",
+          "type": "time",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Verdiğin sözü tutarak etkinlikte üstlendiğin görevi tamamladın.",
+          "type": "dp",
+          "amount": 2
+        }
+      ],
+      "pass": {
+        "text": "Harçlığından küçük bir miktar ayırıp yardım etkinliğinde kullanılacak bir defter aldın ve görevlilere teslim ettin.",
+        "cost": {
+          "money": 1
+        },
+        "reward": 1
+      }
+    },
+    {
+      "id": "İK-07",
+      "title": "Dengeli Bir Gün",
+      "description": "Hafta sonunu hem kendine hem de ailene faydalı olacak şekilde değerlendirmek istiyorsun. Gününü planlamak için farklı fırsatların var.",
+      "values": "Ölçülü yaşama, sağlık, tutumluluk ve aile sorumluluğu.",
+      "category": "İK",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Yeterince uyuyup dengeli beslenerek sağlığına özen gösterdin.",
+          "type": "health",
+          "amount": 2
+        },
+        {
+          "letter": "B",
+          "text": "Gereksiz bir alışverişten vazgeçerek harçlığının bir kısmını biriktirdin.",
+          "type": "money",
+          "amount": 2
+        },
+        {
+          "letter": "C",
+          "text": "Evde ailene yardımcı olup kardeşinle ilgilenerek güzel vakit geçirdin.",
+          "type": "dp",
+          "amount": 2
+        }
+      ]
+    }
+  ],
+  "surprises": [
+    {
+      "id": "SÖ-01",
+      "title": "Unutulan Beslenme",
+      "description": "Sınıf arkadaşın beslenme çantasını evde unutmuş. Öğle arasında karnı acıkmış fakat yanında yiyecek alacak parası yok.\n\nOna kantinden yiyecek alarak yardımcı olabilirsin.",
+      "values": "Paylaşma, merhamet ve yardımlaşma.",
+      "cost": {
+        "money": 2
+      },
+      "reward": 4,
+      "special": false
+    },
+    {
+      "id": "SÖ-02",
+      "title": "Eksik Kırtasiye Malzemeleri",
+      "description": "Okulda maddi imkânları kısıtlı öğrenciler için kırtasiye malzemeleri toplanıyor. Öğretmeniniz herkesin imkânı ölçüsünde katkıda bulunabileceğini söylüyor.\n\nBir öğrenciye kalem ve silgi alınmasına yardımcı olabilirsin.",
+      "values": "Cömertlik, paylaşma ve sosyal sorumluluk.",
+      "cost": {
+        "money": 1
+      },
+      "reward": 3,
+      "special": false
+    },
+    {
+      "id": "SÖ-03",
+      "title": "Komşunu Dinle",
+      "description": "Yaşlı bir komşunuz bir süredir kendini yalnız hissediyor. Ailenle birlikte ziyarete gittiğinizde sohbet edecek birini aradığını fark ediyorsun.\n\nOna zaman ayırarak anlattıklarını dinleyebilir ve güzel bir sohbet gerçekleştirebilirsin.",
+      "values": "Büyüklere saygı, merhamet ve komşuluk.",
+      "cost": {
+        "time": 1
+      },
+      "reward": 3,
+      "special": false
+    },
+    {
+      "id": "SÖ-04",
+      "title": "Miniklere Masal Saati",
+      "description": "Mahalle kültür merkezinde küçük çocuklar için bir masal okuma etkinliği düzenleniyor. Gönüllülerden çocuklara vakit ayırmaları isteniyor.\n\nKüçük çocuklara masal okuyup onlarla ilgilenerek etkinliğe katkı sağlayabilirsin.",
+      "values": "Yardımlaşma, şefkat ve zamanını faydalı kullanma.",
+      "cost": {
+        "time": 2
+      },
+      "reward": 4,
+      "special": false
+    },
+    {
+      "id": "SÖ-05",
+      "title": "Anlaşılmayan Soru",
+      "description": "Arkadaşın ders çalışırken bir soruyu anlamakta zorlanıyor. Sen ise bu konuyu daha önce öğrenmiştin.\n\nSorunun çözümünü ona sabırla anlatarak yardımcı olabilirsin.",
+      "values": "İlim paylaşımı, sabır ve yardımlaşma.",
+      "cost": {
+        "knowledge": 1
+      },
+      "reward": 3,
+      "special": false
+    },
+    {
+      "id": "SÖ-06",
+      "title": "Güvenli İnternet Etkinliği",
+      "description": "Mahalle kültür merkezinde çocuklara yönelik bir internet güvenliği etkinliği düzenleniyor. Bazı çocuklar internetteki yanlış bilgileri ve dolandırıcılık girişimlerini nasıl fark edeceklerini bilmiyor.\n\nÖğrendiğin güvenilir bilgileri yetişkinlerin gözetiminde paylaşarak çocukların bilinçlenmesine katkıda bulunabilirsin.",
+      "values": "Faydalı bilgi paylaşımı, sorumluluk ve yardımlaşma.",
+      "cost": {
+        "knowledge": 2
+      },
+      "reward": 4,
+      "special": false
+    },
+    {
+      "id": "SÖ-07",
+      "title": "Dağılan Spor Malzemeleri",
+      "description": "Mahalledeki spor etkinliği sona erdi. Görevlilerin toplaması gereken toplar ve hafif spor malzemeleri bahçenin farklı yerlerine dağılmış.\n\nMalzemelerin toplanmasına yardımcı olarak görevlilerin işini kolaylaştırabilirsin.",
+      "values": "Yardımlaşma, sorumluluk ve emek.",
+      "cost": {
+        "health": 1
+      },
+      "reward": 3,
+      "special": false
+    },
+    {
+      "id": "SÖ-08",
+      "title": "Spor Şenliği Hazırlığı",
+      "description": "Mahallenizde çocuklar için ücretsiz bir spor şenliği düzenleniyor. Etkinlikten önce oyun alanlarının hazırlanması gerekiyor.\n\nYetişkinlerin gözetiminde hafif spor malzemelerini taşıyıp oyun parkurlarını düzenleyerek etkinliğe destek olabilirsin.",
+      "values": "Dayanışma, gönüllülük, emek ve yardımlaşma.",
+      "cost": {
+        "health": 2
+      },
+      "reward": 4,
+      "special": false
+    },
+    {
+      "id": "SÖ-09",
+      "title": "Birlikte Başarabiliriz!",
+      "description": "Mahalle kültür merkezinde sınavlara hazırlanan küçük öğrenciler için ücretsiz bir çalışma etkinliği düzenleniyor. Bazı öğrencilerin konuları öğrenebilmek için desteğe ihtiyacı var.\n\nBildiklerini paylaşmak ve öğrencilere yeterli zaman ayırmak için gönüllü olabilirsin.",
+      "values": "İlim paylaşımı, fedakârlık, sabır ve yardımlaşma.",
+      "cost": {
+        "time": 2,
+        "knowledge": 1
+      },
+      "reward": 5,
+      "special": true
+    },
+    {
+      "id": "SÖ-10",
+      "title": "Dayanışma Paketi",
+      "description": "Mahallenizde ihtiyaç sahibi ailelere ulaştırılmak üzere yardım paketleri hazırlanıyor. Gönüllüler hem paketlerin içeriğini tamamlamak hem de hafif paketleri dağıtım noktasına taşımak için desteğe ihtiyaç duyuyor.\n\nAilenin bilgisiyle gerekli malzemelere katkıda bulunabilir ve güvenli hazırlık çalışmalarında görev alabilirsin.",
+      "values": "Cömertlik, paylaşma, merhamet ve dayanışma.",
+      "cost": {
+        "money": 2,
+        "health": 1
+      },
+      "reward": 5,
+      "special": true
+    },
+    {
+      "id": "SÖ-11",
+      "title": "Faydalı Bilgiler Köşesi",
+      "description": "Okulunuzda çocukların yararlanabileceği bir bilgilendirme köşesi hazırlanıyor. Burada sağlıklı yaşam, çevreyi koruma ve güvenli internet kullanımı gibi konularda kısa bilgiler paylaşılacak.\n\nGüvenilir kaynaklardan araştırma yapabilir, öğretmeninin kontrolünden geçen bilgileri renkli kartlara dönüştürmek için baskı malzemelerine katkıda bulunabilirsin.",
+      "values": "Faydalı bilgi üretme, doğruluk, sorumluluk ve paylaşma.",
+      "cost": {
+        "knowledge": 2,
+        "money": 1
+      },
+      "reward": 5,
+      "special": true
+    },
+    {
+      "id": "SÖ-12",
+      "title": "Herkes İçin Oyun Alanı",
+      "description": "Mahallenizde farklı ihtiyaçları olan çocukların birlikte eğlenebileceği bir oyun günü düzenleniyor. Gönüllüler, herkesin katılabileceği güvenli ve erişilebilir bir oyun alanı hazırlamak istiyor.\n\nHazırlıklara zaman ayırabilir, yetişkinlerin yönlendirmesiyle hafif oyun malzemelerini taşıyıp alanın düzenlenmesine yardımcı olabilirsin.",
+      "values": "Kapsayıcılık, merhamet, dayanışma ve gönüllülük.",
+      "cost": {
+        "health": 2,
+        "time": 1
+      },
+      "reward": 5,
+      "special": true
+    }
+  ],
+  "rules": [
+    {
+      "title": "1. Oyunun amacı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "İyilik Hamlesi, 2–8 kişiyle oynanan bir şans ve strateji oyunudur. Günlük yaşamdan senaryolarda Davranış Puanı (DP) kazanır veya kaybedersin. Oyunun sonunda en yüksek net DP’ye sahip oyuncu kazanır."
+        },
+        {
+          "type": "p",
+          "text": "Kartlar dürüstlük, yardımlaşma, adalet ve sorumluluk gibi değerlerden ilham alır. Şansla gelen sonuçlar, oyuncuların gerçek hayattaki davranışlarını veya dinî değerini ölçmez."
+        }
+      ]
+    },
+    {
+      "title": "2. Oyun nasıl başlar?",
+      "blocks": [
+        {
+          "type": "bullet",
+          "text": "Oyun başlamadan önce oyuncu sayısı (2–8), senaryo sayısı (en fazla 48) ve sürpriz sıklığı seçilir. Çevrim içi oyunda bu ayarları oda sahibi belirler."
+        },
+        {
+          "type": "bullet",
+          "text": "Senaryo sayısı oyuncu sayısına tam bölünür; herkes eşit sayıda oynar. Çevrim içi oda dolunca oyun başlayabilir. İlk oyuncu rastgele belirlenir."
+        },
+        {
+          "type": "bullet",
+          "text": "Herkes 0 DP ve dört kaynağın her birinden 3 birimle başlar: Zaman, Para, İlim, Sağlık."
+        },
+        {
+          "type": "bullet",
+          "text": "Üç ortak hedef oyun başında açıktır. Puanlar, kaynaklar ve hedef ilerlemeleri ekranda takip edilir."
+        }
+      ]
+    },
+    {
+      "title": "3. Senaryo ve şans kartları",
+      "blocks": [
+        {
+          "type": "bullet",
+          "text": "Sıran geldiğinde senaryo kartını aç; olayı ve A/B/C sonuçlarını oku."
+        },
+        {
+          "type": "bullet",
+          "text": "PAS kullanmayacaksan üç kapalı şans kartını karıştır ve birini seç. Seçtiğin harfi önceden bilemezsin."
+        },
+        {
+          "type": "bullet",
+          "text": "Açılan harfin karşılığı uygulanır: DP kazanabilir, DP kaybedebilir veya kaynak elde edebilirsin. Sonra sıra ilerler."
+        }
+      ]
+    },
+    {
+      "title": "4. PAS seçeneği",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "PAS, A/B/C arasında DP kaybetme ihtimali olan senaryolarda bulunur. Kartta yazan kaynak bedelini, şans kartlarını karıştırmadan önce ödeyebilirsin."
+        },
+        {
+          "type": "p",
+          "text": "PAS kullanırsan kesin +1 DP kazanır ve şans kartı seçmeden turu bitirirsin. Yeterli kaynağın yoksa PAS kullanamazsın. PAS, Cesur Adımlar için biriktirdiğin seriyi sıfırlar."
+        }
+      ]
+    },
+    {
+      "title": "5. Kaynaklar ve davranış puanı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Zaman, Para, İlim ve Sağlık yalnızca oyun içi kaynaklardır. Senaryolardan kazanılır; PAS veya Sürpriz Olay açık artırmalarında harcanabilir."
+        },
+        {
+          "type": "p",
+          "text": "Kaynaklarını sonraki fırsatlar için saklayabilirsin. Negatif DP toplam puanını düşürür. Oyun sonunda kullanılmayan kaynaklar DP’ye dönüştürülmez."
+        }
+      ]
+    },
+    {
+      "title": "6. Sürpriz Olay ve açık artırma",
+      "blocks": [
+        {
+          "type": "bullet",
+          "text": "Her oyuncu başlangıçta seçilen 1, 2 veya 3 senaryoyu tamamladığında Sürpriz Olay açılır. Oyunda en fazla 12 farklı sürpriz oynanır."
+        },
+        {
+          "type": "bullet",
+          "text": "Normal olaylar bir kaynak türü ister ve +3 veya +4 DP verir. Özel olaylar birden fazla kaynak türü ister ve +5 DP verir."
+        },
+        {
+          "type": "bullet",
+          "text": "Teklif vermek isteğe bağlıdır. Karttaki her asgari kaynak miktarını tek başına karşılamalısın; yalnızca kartın istediği türlerden ve elindeki kadar teklif verebilirsin."
+        },
+        {
+          "type": "bullet",
+          "text": "En yüksek toplam kaynak teklifini veren kazanır. Teklif ettiği kaynakları harcar ve kartın DP ödülünü alır. Daha fazla teklif vermek ödülü artırmaz."
+        },
+        {
+          "type": "bullet",
+          "text": "Kaybedenler kaynak harcamaz. Kimse katılmaz veya gereken kaynağa sahip olmazsa kart yanar; kimse puan ya da kaynak kaybetmez."
+        }
+      ]
+    },
+    {
+      "title": "7. Eşit teklifler ve iş birliği",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "İki oyuncu eşit en yüksek teklifi verirse ikisi de kabul ederek iş birliği yapabilir. Her oyuncu kendi teklifinin tamamını harcar ve ödülün tamamını kazanır."
+        },
+        {
+          "type": "p",
+          "text": "Anlaşamazlarsa tekliflerini artırabilirler. Üç veya daha fazla oyuncu eşitse teklif artırma veya gönüllü çekilme ile eşitlik bozulabilir. Tek kişi kalırsa o kazanır; iki kişi kalırsa iş birliği kararı verir."
+        },
+        {
+          "type": "p",
+          "text": "Eşitlik çözülemezse kart yanar ve kimse kaynak harcamaz. Bir olayın tam DP ödülünü en fazla iki oyuncu birlikte alabilir."
+        }
+      ]
+    },
+    {
+      "title": "8. Üç ortak hedef",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Hedef",
+              "Nasıl kazanılır?",
+              "Ödül"
+            ],
+            [
+              "Cesur Adımlar",
+              "Kendi 5 senaryonu art arda PAS kullanmadan tamamla.",
+              "+2 DP"
+            ],
+            [
+              "Kaynakları Değerlendir",
+              "Zaman, Para, İlim ve Sağlık birikimlerini aynı anda sıfırla.",
+              "+4 DP"
+            ],
+            [
+              "Birikim Yarışı",
+              "Tek bir kaynakta ekranda gösterilen hedef sayıya ilk ulaş.",
+              "+15 DP"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Her hedefi ilk tamamlayan alır; aynı oyuncu birden fazla hedef kazanabilir. Hedef puanları yalnızca oyun sonunda eklenir ve kazanılan hedef geri alınmaz."
+        },
+        {
+          "type": "p",
+          "text": "Birikim Yarışı’nda kaynaklar birleştirilmez veya teslim edilmez. Cesur Adımlar’da diğer oyuncuların sıraları seriyi bozmaz."
+        },
+        {
+          "type": "p",
+          "text": "İş birliği sonunda iki oyuncu aynı anda bir hedefi tamamlarsa başlangıç oyuncusundan itibaren masa sırası önceliklidir."
+        }
+      ]
+    },
+    {
+      "title": "9. Çevrim içi süreler",
+      "blocks": [
+        {
+          "type": "bullet",
+          "text": "Bir senaryo turunu tamamlamak için 120 saniyen vardır. Süre dolarsa oyun senin yerine rastgele A/B/C seçer; PAS kullanılmaz."
+        },
+        {
+          "type": "bullet",
+          "text": "Art arda iki kişisel turu zamanında tamamlamazsan koltuğunu bot devralır. Bot, mevcut DP’ni, kaynaklarını ve hedef ilerlemeni koruyarak oyuna devam eder. Zamanında tamamladığın tur hareketsizlik sayacını sıfırlar."
+        },
+        {
+          "type": "bullet",
+          "text": "Açık artırmada teklif süresi 25 saniyedir. En yüksek teklif artık eşitlenemiyorsa sonuç daha erken açıklanabilir. Eşitlik kararlarında 12 saniye vardır; cevap vermemek ittifakı kabul etmek anlamına gelmez."
+        },
+        {
+          "type": "bullet",
+          "text": "Senaryo ve sürpriz sonuçları 5 saniye gösterilir; oyun sonra kendiliğinden devam eder."
+        }
+      ]
+    },
+    {
+      "title": "10. Oyun nasıl biter?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Seçilen senaryolar ve gerekiyorsa son Sürpriz Olay tamamlanınca, kazanılan ortak hedeflerin DP ödülleri eklenir."
+        },
+        {
+          "type": "p",
+          "text": "En yüksek net DP’ye sahip oyuncu kazanır. En yüksek puanda eşitlik varsa oyuncular birlikte kazanır; kalan kaynaklar eşitliği bozmaz."
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "risk",
+      "title": "Cesur Adımlar",
+      "description": "Kendi 5 senaryonu art arda PAS kullanmadan tamamla.",
+      "reward": 2
+    },
+    {
+      "id": "save",
+      "title": "Birikim Yarışı",
+      "description": "Tek bir kaynakta bu oyun için ekranda gösterilen hedefe ulaş.",
+      "reward": 15,
+      "dynamicThreshold": true,
+      "thresholdFormula": "6 + ceil((scenarioCount / playerCount) / 5)"
+    },
+    {
+      "id": "spend",
+      "title": "Kaynakları Değerlendir",
+      "description": "Zaman, Para, İlim ve Sağlık kaynaklarını aynı anda sıfırla.",
+      "reward": 4
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# site/index.html Netlify ve yerel derleme sırasında otomatik üretilir.
+/site/
+
+# Tarayıcı test çıktıları; test kodu GitHub'da kalır.
+/tests/_artifacts/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Cross-browser verification screenshots
+/test-results/
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+*.log
+*.sqlite*

@@ -1,0 +1,778 @@
+{
+  "schema": 1,
+  "date": "2026-11-13",
+  "generator": "Built-in ImageGen",
+  "styleApproval": "Owner approved flat avatar scene style; same-gender peer groups required.",
+  "assets": [
+    {
+      "id": "S01-main",
+      "title": "Ders çalışmak",
+      "avatars": [
+        1,
+        3
+      ],
+      "scene": "One male avatar alone studying diligently at a desk, writing in an open workbook with pencil, closed textbook beside it. No other people.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One male avatar alone studying diligently at a desk, writing in an open workbook with pencil, closed textbook beside it. No other people. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "a5c604cee23cda7f8b5797d7f10d99b4c06c730dfcd74b09e1da0a98ab0b85a5",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S02-book-reading",
+      "title": "Kitap okuma",
+      "avatars": [
+        6,
+        8
+      ],
+      "scene": "One female avatar alone reading an open book attentively, waist up, simple book only. No other people.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One female avatar alone reading an open book attentively, waist up, simple book only. No other people. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "9be3a5142fce2b507963b4728361f1f142fc3373498f6efe6c28958e6aff24e0",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S02-library-tidy",
+      "title": "Kitapları düzenleme",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "Two FEMALE avatar peers carefully returning books to a small simple bookshelf, one passes a book to the other. Both female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar peers carefully returning books to a small simple bookshelf, one passes a book to the other. Both female. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "7b7db530a2cb6cbaa27ec3a1537422d020f295c58115c72be2fa26fc7794d912",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S03-main",
+      "title": "Bilgi araştırmak",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "One male avatar alone researching information using an open reference book and a simple laptop, thoughtful expression. No other people.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One male avatar alone researching information using an open reference book and a simple laptop, thoughtful expression. No other people. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "6dbf933b806fa65ec83d546aa0ca6eb3f601aefc1fe3ca2bce8151bddf7bc23d",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S04-main",
+      "title": "Bilgi paylaşmak",
+      "avatars": [
+        1,
+        3
+      ],
+      "scene": "Two MALE avatar peers, one patiently explaining a simple open book to the other, both listening and respectful. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar peers, one patiently explaining a simple open book to the other, both listening and respectful. Both male. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "32bf9199ac890a4c5b5ddc7330a226c18e0faebcccb96bd6fb2328e83bc45476",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S05-main",
+      "title": "Kopya çekmek",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Two MALE avatar students at adjacent simple desks, one secretly looking sideways at the other's examination paper, the other focused on his own work. Both male. Show dishonest copying clearly, no readable text.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar students at adjacent simple desks, one secretly looking sideways at the other's examination paper, the other focused on his own work. Both male. Show dishonest copying clearly, no readable text. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "7a52a42b8f4c510adffed9a43659ac85651c58121faf012a8403f436a1dae2fc",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S06-main",
+      "title": "Adil görev paylaşımı",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "Three FEMALE avatar peers arranging equal piles of project materials on a simple table together, collaborative discussion and fair sharing. All female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Three FEMALE avatar peers arranging equal piles of project materials on a simple table together, collaborative discussion and fair sharing. All female. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "8f52ff222a9c24643614a38a850d7d62f2f80d75606796a8fc5ada9c1656bae4",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S07-main",
+      "title": "Sorumluluk ihlali",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "Two MALE avatar peers; one works on a simple project at a table while the other ignores his assigned work to use a smartphone, visibly disengaged. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar peers; one works on a simple project at a table while the other ignores his assigned work to use a smartphone, visibly disengaged. Both male. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "c764fd60a7b80ad62414f8f7baba13ce87bcecffc6246b2219281e7045f2b726",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S08-main",
+      "title": "Zaman planlamak",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "One female avatar alone organizing a simple blank planner and small clock at a desk. Abstract colored blocks in planner, no readable numbers or writing.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One female avatar alone organizing a simple blank planner and small clock at a desk. Abstract colored blocks in planner, no readable numbers or writing. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "2599044c75c6a138f400d2a7c782c5742f00ef33ffe306912732cd1ab482dc6f",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S09-main",
+      "title": "Etkinlik hazırlığı",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Two MALE avatar peers preparing a small school charity stall, placing a few neatly folded items on a table. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar peers preparing a small school charity stall, placing a few neatly folded items on a table. Both male. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "5af61b416959d504c84d99d265952f77ad9bfe7e033816772440f00ecbe8bd98",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S10-main",
+      "title": "Harçlık biriktirmek",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "One female avatar alone putting a coin into a simple small coin bank, happy restrained expression. No readable currency symbols.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One female avatar alone putting a coin into a simple small coin bank, happy restrained expression. No readable currency symbols. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "12b6f4f40258b0e73dfddf48959581986b3434170ff63adf8f7fb0318b7b35a6",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S11-main",
+      "title": "Hakkı iade etmek",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "Two MALE avatar peers; one returns a dropped coin purse to its relieved owner. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar peers; one returns a dropped coin purse to its relieved owner. Both male. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "7926ea6eec3f17f2ab59796f29dd2d2769985fe5b922591652ac0efc6197e451",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S12-book",
+      "title": "Kitabı almak",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "Two FEMALE avatar peers at a book table; one secretly takes the other girl's closed book while its owner looks away. Show taking without asking, not a friendly exchange. Both female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar peers at a book table; one secretly takes the other girl's closed book while its owner looks away. Show taking without asking, not a friendly exchange. Both female. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "75f55fd1f1d156e0e466d635ddaa909d62278fe23e4ba400cf2f10280de8e6d7",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S12-food",
+      "title": "Yiyecek almak",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Two MALE avatar peers at a table; one reaches across secretly taking food from the other's plate while its owner looks away. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar peers at a table; one reaches across secretly taking food from the other's plate while its owner looks away. Both male. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "39baf94dee8e405dcbd8d8e122a8e5257bf330811108efcc5a7a7765cbd2beee",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S12-money",
+      "title": "Parayı almak",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "Two FEMALE avatar peers; one secretly takes a coin from the other girl's open coin purse while the owner looks away. Both female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar peers; one secretly takes a coin from the other girl's open coin purse while the owner looks away. Both female. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "1416a096d72bd471040a9126a0c8afef0af75922430d3bff72bb367ec2734905",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S12-toy",
+      "title": "Oyuncağı almak",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "Two MALE avatar peers; one secretly takes a small toy bear from a donation box while the other is occupied tidying it. Both male. No text on box.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar peers; one secretly takes a small toy bear from a donation box while the other is occupied tidying it. Both male. No text on box. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "9ea6ae91d638e5793512e9356f2e0dec4881b9b8b811e917d5dff24caadbca6c",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S13-blocked-seat",
+      "title": "Boş koltuğu kapatma",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "Two FEMALE avatar passengers; seated girl has placed her bag on the adjacent empty seat, preventing a standing female passenger from sitting. Both female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar passengers; seated girl has placed her bag on the adjacent empty seat, preventing a standing female passenger from sitting. Both female. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "5c901a8979695b460278095b4362da28ee8f7044f05171c4edf9f42569027366",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S13-queue",
+      "title": "Sıraya öne geçme",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Three MALE avatar peers in a short queue; one cuts in front of the two waiting peers, who look mildly concerned. All male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Three MALE avatar peers in a short queue; one cuts in front of the two waiting peers, who look mildly concerned. All male. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "355b72af164d98bb46bee58690a94b650e8c072c2f468309ef8b36c4af8ab697",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S14-main",
+      "title": "Yeni birini davet etmek",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "Three FEMALE avatar peers; two warmly beckon a shy newcomer to join their simple tabletop game. All female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Three FEMALE avatar peers; two warmly beckon a shy newcomer to join their simple tabletop game. All female. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "506c748c67709814bc68773e1a9749c47e647983ec76fe75c91c22998226443c",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S15-main",
+      "title": "Birlikte yardım etmek",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "Two MALE avatar peers building a simple school project together, one helping the other lift and position a cardboard model. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar peers building a simple school project together, one helping the other lift and position a cardboard model. Both male. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "f10b6e417df51701d30ebad6bfc73b014522d837b145cdbde81cd228c5702a27",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S16-main",
+      "title": "Alay etmek",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "Three FEMALE avatar peers; two point and laugh unkindly at the third girl, who looks hurt, no exaggerated cruelty. All female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Three FEMALE avatar peers; two point and laugh unkindly at the third girl, who looks hurt, no exaggerated cruelty. All female. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "correctionPrompt": "Edit only anatomy in this illustration. The owner identifies an extra arm on the leftmost green-headscarf girl, near x28.6%,y69.5%. Simplify her pose: keep ONLY her one hand covering her laughing mouth. REMOVE completely the green-sleeved pointing arm and pointing hand in front of the middle blue-headscarf girl's torso (around x32%,y65%). Her other arm should hang naturally at her side, with hand out of frame; integrate the green clothing cleanly. Each person must have exactly two anatomical arms, no duplicated shoulder, elbow, forearm or hand. Keep the middle girl pointing with one arm and the right girl holding her book. Preserve the three FEMALE characters, faces, expressions, identities, headscarf colors, positions, scene meaning, flat illustration style and ivory background. No extra objects or text.",
+      "sourceSha256": "1f05a0d7e34d93746ee74ef00c2bebcfaea87aebfe73fb1be03f5a3e1b64b462",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S17-main",
+      "title": "Saygıyla dinlemek",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Two MALE avatar peers facing each other in respectful conversation, one speaking with an open hand and the other listening attentively. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar peers facing each other in respectful conversation, one speaking with an open hand and the other listening attentively. Both male. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "38c5f0428ffc16dadcdf7d141d32448af436335212cc272a1cff2f8062b310ea",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S18-main",
+      "title": "Özür/teşekkür",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "Two FEMALE avatar peers reconciling, one apologizes with a hand on her chest, the other responds with a warm open gesture. Both female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar peers reconciling, one apologizes with a hand on her chest, the other responds with a warm open gesture. Both female. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "3eb5bf203f5c4d4e99df7ca532846b01ea856be530c15f5a6da20d30f2db2b38",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S19-main",
+      "title": "Yalan ve söylenti",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "Three MALE avatar peers; one whispers a rumor to another while a third nearby looks concerned. All male. No speech bubbles or symbols.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Three MALE avatar peers; one whispers a rumor to another while a third nearby looks concerned. All male. No speech bubbles or symbols. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "3b4a2020fd5bbda84f0a9643c2bb5e732485b5f92e551db3c94c0a4bb9486631",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S20-main",
+      "title": "Özel içeriği paylaşmak",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "Two FEMALE avatar peers; one photographs another girl's private sketchbook with a smartphone while its owner looks concerned and gestures to stop. Both female. Phone screen has abstract image only.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar peers; one photographs another girl's private sketchbook with a smartphone while its owner looks concerned and gestures to stop. Both female. Phone screen has abstract image only. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "c6e5c197721fae3d20b22dfbc699b5bec077128ee87f654d09c8b0e8f94443b1",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S21-main",
+      "title": "Tehlikeli bisiklet",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Two MALE avatar people; male cyclist rides recklessly very close to a startled male pedestrian. Both male. No collision, no injury.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar people; male cyclist rides recklessly very close to a startled male pedestrian. Both male. No collision, no injury. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "116fdc084b5e679662ec59e55551feabe15b9d61f19349873b387be285707f95",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S22-main",
+      "title": "Adil sportif oyun",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "Three FEMALE avatar peers playing football fairly, one returns the ball with a respectful open gesture while others acknowledge it. All female, modest sportswear.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Three FEMALE avatar peers playing football fairly, one returns the ball with a respectful open gesture while others acknowledge it. All female, modest sportswear. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "24787eb18e9b1f00344f1c8e41420e430f0fc40427bab31150615737c23551b7",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S23-main",
+      "title": "Sporda hile yapmak",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "Two MALE avatar peers playing football; one knowingly keeps playing after the ball crossed a simple touchline while the other points to the line. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar peers playing football; one knowingly keeps playing after the ball crossed a simple touchline while the other points to the line. Both male. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "fff4b048f68baf6b6a2935425cdf5fdc40b5a0aa966851abf501743e4b9c3a7b",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S24-sport",
+      "title": "Spor/oyun",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "Two FEMALE avatar peers doing active exercise with a skipping rope and stretches. Both female, modest sportswear.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar peers doing active exercise with a skipping rope and stretches. Both female, modest sportswear. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "6e5c6d331404b8befa251c3b4ecd6d4b9fdf36646dee76de5f2b3b27b2aed72f",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S24-walk",
+      "title": "Yürüyüş",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Two MALE avatar peers taking a healthy brisk walk side by side, simple ground line only, no scenery. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar peers taking a healthy brisk walk side by side, simple ground line only, no scenery. Both male. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "0e8b81943952c384d0aeb7e9c672ba69dc0e74bd6cf5586abfab039f902b6685",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S25-main",
+      "title": "Güvenli bisiklet",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "One female avatar riding a bicycle carefully, wearing a properly fastened cycle helmet over her headscarf, both hands on handlebars. No other people.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One female avatar riding a bicycle carefully, wearing a properly fastened cycle helmet over her headscarf, both hands on handlebars. No other people. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "56f9e80ed101b983cbd31da6c2c52e4176dd283d18aaa4f249d5d8f2432c0d4f",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S26-main",
+      "title": "Düzenli uyku",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "One male avatar asleep peacefully in a simple bed under a green blanket, bedside small clock without readable numbers. No other people.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One male avatar asleep peacefully in a simple bed under a green blanket, bedside small clock without readable numbers. No other people. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "c3cea951f5a6f4812661b74a14b1e459b0a464f78184595d17b30d90b981711e",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S27-main",
+      "title": "Dengeli beslenme",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "One female avatar alone seated at a simple table eating a balanced meal of vegetables, grains and protein, glass of water. No other people.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One female avatar alone seated at a simple table eating a balanced meal of vegetables, grains and protein, glass of water. No other people. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "cff333a180804e26cc333d131a65c537be4b5877d8f9afa832e0abe02a80c738",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S28-main",
+      "title": "Hasta kardeşe yardım",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "A male avatar older brother bringing a glass of water to his younger sick brother resting in a simple bed. Both male, caring gesture.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: A male avatar older brother bringing a glass of water to his younger sick brother resting in a simple bed. Both male, caring gesture. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "correctionPrompt": "Edit only anatomy in this illustration. The owner identifies an extra arm around x66.8%,y75.8% on the sick blond man. REMOVE the resting blue-sleeved forearm and hand lying on the green blanket in the lower right-center. Keep his ONE visible arm reaching to accept the water glass. His other arm must be entirely hidden UNDER the blanket with NO hand or sleeve visible. Each person has exactly two arms total, no duplicated forearms or hands. Keep the brown-haired helper's hand holding the glass and his other hand resting on the bed. Preserve both MALE characters, identities, faces, the water glass, caring action, bed, palette, composition, ivory background and approved flat avatar style. No other changes, no text.\\nSecond correction: Precise anatomy edit only. Remove the sick blond man's ENTIRE visible reaching hand AND blue-sleeved bent arm that reaches toward the water glass (around x54%,y63%). BOTH of the sick man's arms and hands must now be completely hidden under the green blanket; NO visible fingers, hand, wrist or forearm belonging to the patient. Raise and shape the blanket naturally to cover his arms up to mid-chest. He simply rests and looks gratefully at the offered water. Preserve the brown-haired male helper holding the glass in one hand, with his other hand resting on the bed; these are the ONLY TWO visible hands in the entire image, and both connect naturally to the helper's two orange sleeves. Preserve character identities, faces, expressions, glass, bed, colors, two male family members, ivory background, and flat approved avatar style. No new limbs or objects.",
+      "sourceSha256": "ec38dec614b675bad95188978b1c6de5a0d63a8053970c5ebcb380d75abd1607",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S29-main",
+      "title": "Kırıcı konuşmak",
+      "avatars": [
+        3,
+        1
+      ],
+      "scene": "Two MALE avatar brothers; one speaks angrily with tense hands, the younger looks hurt and withdrawn. Both male. No text, threats or physical violence.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar brothers; one speaks angrily with tense hands, the younger looks hurt and withdrawn. Both male. No text, threats or physical violence. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "2abf91f4423f162fc25d35f5abdf2a084c082cd03a985bc3d1ceffe0decdcb11",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S30-main",
+      "title": "Sakinleşmek",
+      "avatars": [
+        8,
+        6
+      ],
+      "scene": "One female avatar alone sitting comfortably with eyes closed, shoulders relaxed, hands resting on knees, calmly taking a break. Simple chair only.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One female avatar alone sitting comfortably with eyes closed, shoulders relaxed, hands resting on knees, calmly taking a break. Simple chair only. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "0c61049e019d702e577a61cba88f1d7cf3b0d7e6a63c81f6d630aa8923401b5d",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S31-chores",
+      "title": "Ev işi",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "Two FEMALE avatar family members preparing the family table together, one carries folded napkins, the other places a plate. Both female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar family members preparing the family table together, one carries folded napkins, the other places a plate. Both female. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "0e0dedc89fa869f697ad87c65494e91cb178e96c32bdabbf576a4ffa0cbd3226",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S31-greeting",
+      "title": "Aileyi karşılama",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Male avatar son warmly greets his father returning home and helps take his coat at a minimally suggested doorway. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Male avatar son warmly greets his father returning home and helps take his coat at a minimally suggested doorway. Both male. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "ccc9cf653489d0e1d90cd693e79bb1befcbde39905444142835c94e62f0c2d20",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S32-main",
+      "title": "Büyüklerle ilgilenmek",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "A female avatar talking attentively with an elderly woman seated comfortably, warm respectful listening, two simple chairs. Both female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: A female avatar talking attentively with an elderly woman seated comfortably, warm respectful listening, two simple chairs. Both female. The reference avatars are character identity references, not content to copy as portrait tiles. Use only the gender specified in the scene for all people. Show exactly the described action. No extra person, no opposite-gender person. No moral score, halo, reward, warning badge, icon or judgment overlay. This scene is used across multiple cards so do not invent a specific test, cheating offer or narrative beyond the required scene.",
+      "sourceSha256": "3fb854016424628113a52650e496b6d51e2abfffd458ac21c828999c3e23074c",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S33-groceries",
+      "title": "Market poşetleri",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "A male avatar helping an elderly man carry a paper bag of groceries, both holding the bag carefully. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: A male avatar helping an elderly man carry a paper bag of groceries, both holding the bag carefully. Both male. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "ee4e5d767978eebdc4f79ed1332bab3a12a0aadb856141eb0c2abc97b6650d63",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S33-moving-boxes",
+      "title": "Taşınma kutuları",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "Two FEMALE avatar neighbors helping carry small light moving boxes together. Both female. No furniture or room scenery.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar neighbors helping carry small light moving boxes together. Both female. No furniture or room scenery. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "832d7ab421ecd3313b4823028a2f1d06618b7cb2f772cb4274ec087fda182a83",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S34-main",
+      "title": "Apartmanda gürültü",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Two MALE avatar neighbors; one plays music loudly from a small speaker, while the other covers his ears looking disturbed. Both male. No music notes or text.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar neighbors; one plays music loudly from a small speaker, while the other covers his ears looking disturbed. Both male. No music notes or text. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "5ebe521c2f2710ba739f422cece3c70cbd7ee9f9943e7af63e516840d424e86b",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S35-main",
+      "title": "Sessizliğe saygı",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "Two FEMALE avatar neighbors; one gently gestures for quiet and turns down a small speaker while the other rests peacefully. Both female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar neighbors; one gently gestures for quiet and turns down a small speaker while the other rests peacefully. Both female. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "27e313f829d644393414a3ca41e19532af6c8df7d18a6fd32008949049aeb3c0",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S36-bus-seat",
+      "title": "Otobüste yer verme",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "A male avatar standing aside and respectfully offering his simple bus seat to an elderly man with a cane. Both male. Minimal seat and support pole only.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: A male avatar standing aside and respectfully offering his simple bus seat to an elderly man with a cane. Both male. Minimal seat and support pole only. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "11201b05abc428d14b8d3ef27edcc3bbef3c1c3b8c8d41c9aa4b4967746130ee",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S36-park-bench",
+      "title": "Parkta bank gösterme",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "A female avatar respectfully guiding an elderly woman toward an empty simple park bench. Both female. Bench only, no park scenery.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: A female avatar respectfully guiding an elderly woman toward an empty simple park bench. Both female. Bench only, no park scenery. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "9fd2d70ed28f37f979fe2dd6899bb55c30889f63a38a8a158e8f3c7ff6fdd5bf",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S37-main",
+      "title": "Bağış ve paylaşım",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Two MALE avatar peers sharing useful belongings; one places a few good-condition books and a toy in a small donation box, the other helps. Both male. No text or symbols.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar peers sharing useful belongings; one places a few good-condition books and a toy in a small donation box, the other helps. Both male. No text or symbols. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "769bc991e21269f6031bea537a7990371eaf1168c2b07b3a0639d4d955e1ecd3",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S38-main",
+      "title": "Çevre temizliği",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "Two FEMALE avatar peers wearing simple gloves safely picking up clean paper litter into a recycling bin, only harmless litter. Both female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar peers wearing simple gloves safely picking up clean paper litter into a recycling bin, only harmless litter. Both female. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "49eb80a2f2112773bece918dcf4fc011f593eaf630fb34e7e3e8769a050b0e3a",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S39-food-waste",
+      "title": "Yiyecek israfı",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "One male avatar deliberately scraping an excessive plate of still-edible bread and fruit into a bin, regretless distracted expression. No other people.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One male avatar deliberately scraping an excessive plate of still-edible bread and fruit into a bin, regretless distracted expression. No other people. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "742f682ca0a618b9da688e8e2aedfe18242cc110bf22a8a989435a4d6620df07",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S39-litter",
+      "title": "Çöp bırakma",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "One female avatar dropping a snack wrapper on the ground and walking away, a nearby simple bin unused. No other people. Wrapper clearly visible.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One female avatar dropping a snack wrapper on the ground and walking away, a nearby simple bin unused. No other people. Wrapper clearly visible. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "3a7281f9696294677a8c7190ca7d7a8e282f5358e78c34145ebecc5e400d78c3",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S39-paper",
+      "title": "Kâğıda zarar",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "One male avatar deliberately tearing clean usable paper beside an open book, paper scraps on simple desk. No other people, no readable text.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One male avatar deliberately tearing clean usable paper beside an open book, paper scraps on simple desk. No other people, no readable text. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "27e1c9fc3f5e8ddd69b9e3256d26ed80b344e28b2ce81e444b634d739ee1fa58",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S39-water-waste",
+      "title": "Açık musluk",
+      "avatars": [
+        7,
+        5
+      ],
+      "scene": "One female avatar walking away from a still-running tap at a simple sink, leaving a clear stream of water flowing. No other people.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One female avatar walking away from a still-running tap at a simple sink, leaving a clear stream of water flowing. No other people. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "correctionPrompt": "Edit the woman's EYES ONLY. The previous edit did not simplify them enough. Replace BOTH anime eyes with simple small SOLID DARK OVAL DOTS, like flat avatar icon eyes. ZERO white sclera anywhere, ZERO white crescent, ZERO iris rings, ZERO highlights. Each eye must be one simple filled dark navy oval (#173746), with a tiny upper eyelid if necessary. The eye on viewer-left is currently very large and ringed by white: remove all its white and shrink the dark oval to about 70% of current height and width. Apply matching treatment to viewer-right eye. Keep their center positions and rightward gaze; preserve face, eyebrows, nose, smile, headscarf, person, body, running tap, sink, background and all other pixels as closely as possible. This is a flat simple avatar eye correction, not realistic eye anatomy.",
+      "sourceSha256": "3f833ef8c21617db7715dbf03317b034d878c466878d5ab15878b660892cccd9",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S40-main",
+      "title": "Suyu korumak",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "One male avatar turning OFF a tap at a simple sink to conserve water, hand on tap handle, only one last drop, no running stream. No other people.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One male avatar turning OFF a tap at a simple sink to conserve water, hand on tap handle, only one last drop, no running stream. No other people. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "ca66cbead54e0d10c5290699cea4e7a2071dd8305acbb578d3ce0b5aa6c6bab0",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S41-main",
+      "title": "Kediye su vermek",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "One female avatar carefully setting a bowl of fresh water on the ground for a small calm cat, caring gesture. No other people.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One female avatar carefully setting a bowl of fresh water on the ground for a small calm cat, caring gesture. No other people. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "09a47d203a1306a246c583e6aef7ed13c1fbc49cb9c94cf5ce7bf63a0877ec29",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S42-main",
+      "title": "Fidan dikmek",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Two MALE avatar people, a young man and an older male adult, carefully planting one small sapling together with a little trowel and soil mound. Both male.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two MALE avatar people, a young man and an older male adult, carefully planting one small sapling together with a little trowel and soil mound. Both male. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "95d9edf1eb390e672f2abcf5c571276c679428a32f93c27e2a4ee8a18debe10b",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S43-home",
+      "title": "Evde namaz",
+      "avatars": [
+        3,
+        1
+      ],
+      "scene": "One male avatar praying alone at home on a plain green prayer mat, standing respectfully with hands folded, simple side three-quarter view. No writing, no divine figures, no room scenery.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One male avatar praying alone at home on a plain green prayer mat, standing respectfully with hands folded, simple side three-quarter view. No writing, no divine figures, no room scenery. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "b2d9eb2be40587a46b684cb1ecc1b4e36e558872485ac1c83018247f07ab9039",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S43-mosque",
+      "title": "Teravih/cami",
+      "avatars": [
+        4,
+        2
+      ],
+      "scene": "Three MALE avatar friends respectfully arriving together at a mosque for evening prayer, just a very simple mosque doorway silhouette behind them. All male, modest clothes. No text or sacred calligraphy.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Three MALE avatar friends respectfully arriving together at a mosque for evening prayer, just a very simple mosque doorway silhouette behind them. All male, modest clothes. No text or sacred calligraphy. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "39bfead306db78c936998123b7dd67957c670741e749bd1c3c0e53509bf27c0c",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S44-handmade-card",
+      "title": "El yapımı kart",
+      "avatars": [
+        5,
+        7
+      ],
+      "scene": "Two FEMALE avatar peers; one gives her friend a simple handmade greeting card decorated only with a small flower illustration, no writing. Both female.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Two FEMALE avatar peers; one gives her friend a simple handmade greeting card decorated only with a small flower illustration, no writing. Both female. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "5182b8edb0fa60e1769088644ad51f52ca9645ea3ddcf325be658064eb349e4a",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S44-party-surprise",
+      "title": "Doğum günü sürprizi",
+      "avatars": [
+        2,
+        4
+      ],
+      "scene": "Three MALE avatar friends celebrating a friend's birthday with a small cake and a wrapped present on a table, warm restrained joy. All male. No candles shaped as numbers, no text, no decor.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: Three MALE avatar friends celebrating a friend's birthday with a small cake and a wrapped present on a table, warm restrained joy. All male. No candles shaped as numbers, no text, no decor. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "d5c71b50e2e7d2f77c2c56dcd597453b015ccbffcf5a389a528d029ab8b42117",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    },
+    {
+      "id": "S45-main",
+      "title": "Hayvanı korkutmak",
+      "avatars": [
+        3,
+        1
+      ],
+      "scene": "One male avatar deliberately chasing and frightening a small cat, cat hurries away with startled ears, no contact and no injury. No other people.",
+      "prompt": "Use case: illustration-story. Asset: ONE production landscape card illustration for Iyilik Hamlesi, 2:1 aspect ratio. References 1 and 2 are existing game avatars: preserve recognizable faces/hair/headscarves and clothes colors; reference 3 is the OWNER-APPROVED scene style. Use that clean softly shaded flat vector-like raster language, simple rounded shapes and understated faces. Plain uniform warm ivory #fffefb background, forest green/sage/ochre/navy palette, 2-3 essential props maximum. Centered clear action, subjects occupy central 80% of image with generous whitespace. Render the whole scene with breathing room without cropped heads/hands. Design for readable 200px card thumbnail. No text, letters, numbers, watermark, borders, panels, collage, scenery, cinematic light, grain, painterly texture, anime eyes. ONE scene only. Characters are avatar people acting in a situation, not floating head portraits. REQUIRED SCENE: One male avatar deliberately chasing and frightening a small cat, cat hurries away with startled ears, no contact and no injury. No other people. Main character identity reference 1; supporting character identity reference 2 if described. All people must be the SAME GENDER specified in the scene. ANATOMY IS CRITICAL: exactly two arms per person, each visible hand clearly connected through one forearm and elbow to its own shoulder. Prefer only ONE visible arm per person when possible; keep the other arm naturally hidden behind their torso or below frame. Do not add a second resting arm when a person is already holding an object. No overlapping ambiguous hands, extra limbs, detached fingers, extra people, moral badges or judgment symbols.",
+      "sourceSha256": "c5e91fe8be4ccea6eac89c8ea2ee546ad24ec76ea51cb70625e10ac91603d70c",
+      "sourceWidth": 1774,
+      "sourceHeight": 887
+    }
+  ]
+}

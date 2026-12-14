@@ -1,0 +1,23 @@
+{
+  "method": "canonical-v1.4-engine-full-game-tournament",
+  "source": "analysis/dinamik-hedef-adalet-2026/research/dengeleme_simulator.js (12 documented profiles)",
+  "script": "online/tests/bot-tournament.mjs",
+  "seed": 37491,
+  "games": 2800,
+  "interpretation": "Ranked by fractional shared-win percentage among each policy's appearances in 2–8 player full games. Not a claim about human players; sample sizes differ by profile.",
+  "winner": "agresif_ihale",
+  "ranked": [
+    {"name":"agresif_ihale","games":1249,"winRate":38.74,"meanDP":12.06},
+    {"name":"hedef_sifirlama","games":1179,"winRate":34.51,"meanDP":11.99},
+    {"name":"rakip_takip","games":1171,"winRate":27.75,"meanDP":10.16},
+    {"name":"abc_odakli","games":1044,"winRate":20.96,"meanDP":7.01},
+    {"name":"denge","games":1008,"winRate":18.52,"meanDP":7.75},
+    {"name":"geri_donus","games":720,"winRate":18.25,"meanDP":8.13},
+    {"name":"firsatci_biriktir","games":1319,"winRate":16.9,"meanDP":7.58},
+    {"name":"pas_odakli","games":1210,"winRate":16.78,"meanDP":9.7},
+    {"name":"tutumlu_ihale","games":1205,"winRate":15.48,"meanDP":6.65},
+    {"name":"esnek_koruyucu","games":1304,"winRate":13.36,"meanDP":5.98},
+    {"name":"sabit_kaynak","games":1277,"winRate":11.38,"meanDP":5.6},
+    {"name":"tam_biriktir","games":1314,"winRate":8.79,"meanDP":2.82}
+  ]
+}
