@@ -4,7 +4,7 @@
 
 <h1 align="center">İyilik Hamlesi</h1>
 <p align="center">A strategy card game for 2–8 players · Turkish · Browser</p>
-<p align="center"><a href="https://github.com/influx34/iyilik-hamlesi-source/archive/refs/heads/main.zip"><strong>Download the game</strong></a> &nbsp; · &nbsp; <a href="docs/Iyilik_Hamlesi_Kural_Kitapcigi_v1_4.md">Rules in Turkish</a> &nbsp; · &nbsp; <a href="#development">Development</a></p>
+<p align="center"><a href="https://github.com/influx34/iyilik-hamlesi-source/archive/refs/heads/main.zip"><strong>Download the game</strong></a> &nbsp; · &nbsp; <a href="docs/Iyilik_Hamlesi_Kural_Kitapcigi_v1_4.md">Rules in Turkish</a> &nbsp; · &nbsp; <a href="#development">Development</a> &nbsp; · &nbsp; <a href="https://buymeacoffee.com/influx34">☕ Buy me a coffee</a></p>
 
 Do you spend your last time token to avoid a risky choice, or save it for an auction? In **İyilik Hamlesi**, each player manages four resources — time, money, knowledge and health — while competing to complete three shared goals.
 
