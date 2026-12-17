@@ -18,6 +18,22 @@ The deck includes **48 scenarios and 12 surprise events**. In a scenario, weigh 
 
 <p align="center"><img src="online/public/option-art/S05-main.webp" width="48%" alt="Two students working at their desks"> <img src="online/public/option-art/S06-main.webp" width="48%" alt="Three students discussing their work"></p>
 
+## In-Game Screenshots
+
+Follow Deniz through a 12-scenario match against three bots on the [live site](https://iyilikhamlesi.com/). The game interface is in Turkish.
+
+| Main menu | Lobby |
+| :---: | :---: |
+| ![Create a private room or join a table with a room code](docs/images/01-Main-Menu.jpg) | ![Deniz and three bots ready to play in a four-player room](docs/images/02-Lobby.jpg) |
+
+**Gameplay** · A classmate makes a mistake at the board. The three cards show how each response affects your score or resources.
+
+![Three responses to a classmate’s mistake, with shared goals above the cards and live scores on the right](docs/images/03-Gameplay.jpg)
+
+| Auction | Match results |
+| :---: | :---: |
+| ![Deniz and İbrahim each bid three units of knowledge in the internet safety auction](docs/images/04-Auction.jpg) | ![Deniz wins with 11 DP, followed by İbrahim with 7, Hüseyin with 6 and Can with 1](docs/images/05-Results.jpg) |
+
 ## Inside the project
 
 | Area | Where to start |
